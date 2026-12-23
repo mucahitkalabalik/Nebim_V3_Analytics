@@ -282,7 +282,7 @@ const navItems = computed(() => {
 const viewTitle = computed(() => {
   const map = {
     overview: {
-      title: "Satış ve Envanter Özeti",
+      title: " Seni seviyom Medo !!!!",
       sub: `${meta.value.title || meta.value.fileName} · ${meta.value.periodDays} günlük SQL Server verisi`,
     },
     brands: {
@@ -365,7 +365,7 @@ watch(activeView, () => {
           <h1
             class="font-display text-sm font-extrabold tracking-tight text-slate-900 dark:text-white"
           >
-            Seni seviyom Medo !!!!
+            Nebim V3 Analytics
           </h1>
           <p
             class="flex items-center gap-1 text-[10px] font-semibold text-emerald-600 dark:text-emerald-400"
