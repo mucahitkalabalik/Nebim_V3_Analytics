@@ -282,7 +282,7 @@ const navItems = computed(() => {
 const viewTitle = computed(() => {
   const map = {
     overview: {
-      title: " Seni seviyom Medo !!!!",
+      title: "Satış ve Envanter Özeti",
       sub: `${meta.value.title || meta.value.fileName} · ${meta.value.periodDays} günlük SQL Server verisi`,
     },
     brands: {
