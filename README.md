@@ -57,4 +57,4 @@ Frontend `http://localhost:5173` adresinde açılır ve `/api` isteklerini otoma
 | Manager | `yonetici@nebimpanel.local` | `Manager123!` |
 | Viewer | `izleyici@nebimpanel.local` | `Viewer123!` |
 
-> **Güvenlik Notu:** Canlı (production) ortama almadan önce `NEBIM_ADMIN_PASSWORD`, `NEBIM_MANAGER_PASSWORD` ve `NEBIM_VIEWER_PASSWORD` ortam değişkenleriyle güçlü şifreler tanımlayın ve `ConnectionStrings:DefaultConnection` değerini tam SQL Server sunucunuza yönlendirin.
+
