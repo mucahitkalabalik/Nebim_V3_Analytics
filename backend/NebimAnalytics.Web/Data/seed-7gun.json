@@ -1,0 +1,3283 @@
+{
+  "meta": {
+    "fileName": "7gün.xlsx",
+    "periodDays": 7,
+    "source": "Nebim V3 Raporu",
+    "stores": [
+      {
+        "id": "umraniye",
+        "code": "3401",
+        "name": "Ümraniye Mağazası",
+        "shortName": "Ümraniye",
+        "color": "#4F46E5"
+      },
+      {
+        "id": "avcilar",
+        "code": "3402",
+        "name": "Avcılar Mağazası",
+        "shortName": "Avcılar",
+        "color": "#0D9488"
+      }
+    ],
+    "excelGrandTotal": {
+      "umraniyeSales": 6960,
+      "umraniyeInventory": 62875,
+      "avcilarSales": 4727,
+      "avcilarInventory": 42523,
+      "totalSales": 11687,
+      "totalInventory": 105398
+    }
+  },
+  "rows": [
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 801 UZUN KOL BİSİKLET YAKA",
+      "cost": 105,
+      "price": 169.99,
+      "uSales": 248,
+      "uInv": 995,
+      "aSales": 84,
+      "aInv": 1076
+    },
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 802 UZUN KOL BALIKÇI YAKA",
+      "cost": 105,
+      "price": 169.99,
+      "uSales": 157,
+      "uInv": 858,
+      "aSales": 148,
+      "aInv": 1131
+    },
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 701 KOLSUZ BİSİKLET YAKA",
+      "cost": 85,
+      "price": 139.99,
+      "uSales": 112,
+      "uInv": 584,
+      "aSales": 22,
+      "aInv": 807
+    },
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 602 KISA KOL BALIKÇI YAKA",
+      "cost": 90,
+      "price": 149.99,
+      "uSales": 55,
+      "uInv": 696,
+      "aSales": 23,
+      "aInv": 553
+    },
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 601 KISA KOL BİSİKLET YAKA",
+      "cost": 90,
+      "price": 149.99,
+      "uSales": 28,
+      "uInv": 609,
+      "aSales": 34,
+      "aInv": 687
+    },
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 057 T.C.R. ERKEK TERMAL TAYT",
+      "cost": 130,
+      "price": 209.99,
+      "uSales": 30,
+      "uInv": 335,
+      "aSales": 6,
+      "aInv": 444
+    },
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 702 KOLSUZ BALIKÇI YAKA",
+      "cost": 85,
+      "price": 139.99,
+      "uSales": 17,
+      "uInv": 453,
+      "aSales": 10,
+      "aInv": 427
+    },
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 055 KADIN TERMAL ALT",
+      "cost": 125,
+      "price": 209.99,
+      "uSales": 16,
+      "uInv": 237,
+      "aSales": 7,
+      "aInv": 268
+    },
+    {
+      "brand": "SILA SELLA",
+      "name": "SILA SELLA 058 T.C.R. ERKEK TERMAL ÜST",
+      "cost": 145,
+      "price": 209.99,
+      "uSales": 12,
+      "uInv": 98,
+      "aSales": 7,
+      "aInv": 173
+    },
+    {
+      "brand": "RİNDA",
+      "name": "RİNDA SÜPREM GENÇ UZUN KOL PİJAMA TAKIM",
+      "cost": 118,
+      "price": 179.99,
+      "uSales": 164,
+      "uInv": 389,
+      "aSales": 117,
+      "aInv": 277
+    },
+    {
+      "brand": "RİNDA",
+      "name": "RİNDA SÜET DÜĞMELİ PİJAMA TAKIM",
+      "cost": 215,
+      "price": 319.99,
+      "uSales": 85,
+      "uInv": 1307,
+      "aSales": 99,
+      "aInv": 904
+    },
+    {
+      "brand": "RİNDA",
+      "name": "RİNDA KADİFE TEK ALT",
+      "cost": 135,
+      "price": 209.99,
+      "uSales": 79,
+      "uInv": 1405,
+      "aSales": 73,
+      "aInv": 1578
+    },
+    {
+      "brand": "RİNDA",
+      "name": "RİNDA RAPORLU İNTERLOK FİYONKLU UZUNKOL TAKIM",
+      "cost": 175,
+      "price": 249.99,
+      "uSales": 37,
+      "uInv": 254,
+      "aSales": 49,
+      "aInv": 260
+    },
+    {
+      "brand": "RİNDA",
+      "name": "RİNDA SÜET BİSİKLET YAKA UZUNKOL PİJAMA TAKIMI",
+      "cost": 175,
+      "price": 249.99,
+      "uSales": 44,
+      "uInv": 721,
+      "aSales": 39,
+      "aInv": 780
+    },
+    {
+      "brand": "RİNDA",
+      "name": "RİNDA SÜET FİYONKLU UZUNKOL PİJAMA TAKIM",
+      "cost": 175,
+      "price": 249.99,
+      "uSales": 40,
+      "uInv": 170,
+      "aSales": 42,
+      "aInv": 62
+    },
+    {
+      "brand": "RİNDA",
+      "name": "RİNDA SÜET ÇOCUK DÜĞMELİ PİJAMA TAKIM",
+      "cost": 185,
+      "price": 299.99,
+      "uSales": 13,
+      "uInv": 341,
+      "aSales": 18,
+      "aInv": 344
+    },
+    {
+      "brand": "RİNDA",
+      "name": "RİNDA KADİFE UZUNKOL TAKIM",
+      "cost": 274,
+      "price": 449.99,
+      "uSales": 8,
+      "uInv": 26,
+      "aSales": 17,
+      "aInv": 40
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM BAYAN SAKALLI ELDİVEN",
+      "cost": 55,
+      "price": 89.99,
+      "uSales": 130,
+      "uInv": 1011,
+      "aSales": 180,
+      "aInv": 649
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM ÇOCUK ELDİVEN",
+      "cost": 90,
+      "price": 159.99,
+      "uSales": 99,
+      "uInv": 366,
+      "aSales": 100,
+      "aInv": 489
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM ZR DESENLİ ŞAL",
+      "cost": 90,
+      "price": 149.99,
+      "uSales": 88,
+      "uInv": 379,
+      "aSales": 17,
+      "aInv": 393
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM KADIN PELUŞ BERE",
+      "cost": 75,
+      "price": 129.99,
+      "uSales": 61,
+      "uInv": 377,
+      "aSales": 26,
+      "aInv": 416
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM PÜSKÜLLÜ ŞAL",
+      "cost": 120,
+      "price": 199.99,
+      "uSales": 49,
+      "uInv": 383,
+      "aSales": 23,
+      "aInv": 197
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM YETİŞKİN KATLAMALI KULAKLIK",
+      "cost": 85,
+      "price": 149.99,
+      "uSales": 46,
+      "uInv": 398,
+      "aSales": 11,
+      "aInv": 433
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM ÇOCUK BERE",
+      "cost": 150,
+      "price": 249.99,
+      "uSales": 9,
+      "uInv": 107,
+      "aSales": 4,
+      "aInv": 47
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM BAYAN ELDİVEN",
+      "cost": 170,
+      "price": 299.99,
+      "uSales": 6,
+      "uInv": 97,
+      "aSales": 6,
+      "aInv": 96
+    },
+    {
+      "brand": "BİLEM",
+      "name": "BİLEM TAŞLI PELUŞ ELDİVEN",
+      "cost": 90,
+      "price": 159.99,
+      "uSales": 11,
+      "uInv": 109,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "YUNUS EVREN",
+      "name": "YUNUS EVREN UZUN KOL BASKILI K. ÇİZGİLİ BLUZ",
+      "cost": 220,
+      "price": 359.99,
+      "uSales": 99,
+      "uInv": 153,
+      "aSales": 71,
+      "aInv": 168
+    },
+    {
+      "brand": "YUNUS EVREN",
+      "name": "YUNUS EVREN UZUN KOL ÇİZGİLİ OYSHO BLUZ",
+      "cost": 190,
+      "price": 359.99,
+      "uSales": 59,
+      "uInv": 681,
+      "aSales": 79,
+      "aInv": 182
+    },
+    {
+      "brand": "YUNUS EVREN",
+      "name": "YUNUS EVREN ÇAPRAZ ÇIMALI UZUNKOL TAKIM",
+      "cost": 460,
+      "price": 699.99,
+      "uSales": 74,
+      "uInv": -14,
+      "aSales": 29,
+      "aInv": -15
+    },
+    {
+      "brand": "YUNUS EVREN",
+      "name": "YUNUS EVREN OVAL ÇIMALI UZUNKOL TAKIM",
+      "cost": 400,
+      "price": 699.99,
+      "uSales": 58,
+      "uInv": 119,
+      "aSales": 18,
+      "aInv": 36
+    },
+    {
+      "brand": "YUNUS EVREN",
+      "name": "YUNUS EVREN UZUN KOL OVERSİZE BLUZ",
+      "cost": 180,
+      "price": 359.99,
+      "uSales": 51,
+      "uInv": 209,
+      "aSales": 10,
+      "aInv": 42
+    },
+    {
+      "brand": "YUNUS EVREN",
+      "name": "YUNUS EVREN ÇITLI UZUNKOL TAKIM",
+      "cost": 450,
+      "price": 699.99,
+      "uSales": 31,
+      "uInv": 69,
+      "aSales": 11,
+      "aInv": 11
+    },
+    {
+      "brand": "YUNUS EVREN",
+      "name": "YUNUS EVREN YANI FERMUARLI UZUNKOL TAKIM",
+      "cost": 460,
+      "price": 699.99,
+      "uSales": 41,
+      "uInv": 142,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "YUNUS EVREN",
+      "name": "YUNUS EVREN ASİMETRİK UZUNKOL TAKIM",
+      "cost": 400,
+      "price": 699.99,
+      "uSales": 10,
+      "uInv": 99,
+      "aSales": 21,
+      "aInv": 60
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN PELUŞ SWEAT",
+      "cost": 325,
+      "price": 499.99,
+      "uSales": 61,
+      "uInv": 365,
+      "aSales": 39,
+      "aInv": 240
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN 3 İPLİK SWEAT",
+      "cost": 260,
+      "price": 399.99,
+      "uSales": 15,
+      "uInv": 186,
+      "aSales": 35,
+      "aInv": 201
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN ÇİFT CEPLİ 3 İPLİK PANTOLON",
+      "cost": 380,
+      "price": 549.99,
+      "uSales": 21,
+      "uInv": 104,
+      "aSales": 28,
+      "aInv": 197
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN BASKILI UZUNKOL BADİ",
+      "cost": 170,
+      "price": 259.99,
+      "uSales": 35,
+      "uInv": 116,
+      "aSales": 12,
+      "aInv": 293
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN YAKALI FERMUARLI UZUN KOL BADİ",
+      "cost": 130,
+      "price": 199.99,
+      "uSales": 8,
+      "uInv": -125,
+      "aSales": 36,
+      "aInv": -146
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN SIRTI TAŞLI FERMUARLI SWEAT",
+      "cost": 390,
+      "price": 649.99,
+      "uSales": 17,
+      "uInv": 167,
+      "aSales": 26,
+      "aInv": 85
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN ŞAPKALI CEPLİ PELUŞ SWEAT",
+      "cost": 350,
+      "price": 549.99,
+      "uSales": 25,
+      "uInv": 47,
+      "aSales": 15,
+      "aInv": 61
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN ARABİYELİ OYSHO TEK ALT",
+      "cost": 260,
+      "price": 409.99,
+      "uSales": 8,
+      "uInv": 70,
+      "aSales": 32,
+      "aInv": 67
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN VD EŞOFMAN",
+      "cost": 290,
+      "price": 449.99,
+      "uSales": 17,
+      "uInv": 120,
+      "aSales": 22,
+      "aInv": 82
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN KRİSTAL SWEATSHIRT",
+      "cost": 170,
+      "price": 259.99,
+      "uSales": 8,
+      "uInv": 196,
+      "aSales": 30,
+      "aInv": 146
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN DÜŞÜK OMUZ SWEATSHIRT",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 5,
+      "uInv": 132,
+      "aSales": 24,
+      "aInv": 112
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN YARIM FERMUARLI 3 İPLİK SWEAT",
+      "cost": 300,
+      "price": 399.99,
+      "uSales": 2,
+      "uInv": 143,
+      "aSales": 19,
+      "aInv": 104
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN BOLPAÇA OYSHO EŞOFMAN ALTI",
+      "cost": 250,
+      "price": 409.99,
+      "uSales": 4,
+      "uInv": 93,
+      "aSales": 14,
+      "aInv": 114
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN ÇİZGİLİ BASKILI SWEAT",
+      "cost": 240,
+      "price": 359.99,
+      "uSales": 6,
+      "uInv": 13,
+      "aSales": 12,
+      "aInv": 7
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN BADİ FERMUARLI",
+      "cost": 140,
+      "price": 199.99,
+      "uSales": 2,
+      "uInv": 241,
+      "aSales": 0,
+      "aInv": 336
+    },
+    {
+      "brand": "LCN",
+      "name": "LCN V YAKA OYSHO SWEATSHIRT",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 0,
+      "uInv": 12,
+      "aSales": 0,
+      "aInv": 2
+    },
+    {
+      "brand": "ECRİN GİYİM",
+      "name": "ECRİN GİYİM İNTERLOK TEK ALT",
+      "cost": 62.5,
+      "price": 99.99,
+      "uSales": 171,
+      "uInv": 473,
+      "aSales": 28,
+      "aInv": 720
+    },
+    {
+      "brand": "ECRİN GİYİM",
+      "name": "ECRİN GİYİM BASİC İNTERLOK PİJAMA TK",
+      "cost": 145,
+      "price": 209.99,
+      "uSales": 135,
+      "uInv": 304,
+      "aSales": 64,
+      "aInv": 327
+    },
+    {
+      "brand": "ECRİN GİYİM",
+      "name": "ECRİN GİYİM İNTERLOK FİYONKLU PİJAMA TK",
+      "cost": 160,
+      "price": 249.99,
+      "uSales": 69,
+      "uInv": 162,
+      "aSales": 60,
+      "aInv": 101
+    },
+    {
+      "brand": "AKYILDIZ",
+      "name": "AKYILDIZ KADIN SAKALLI ÇORAP",
+      "cost": 15,
+      "price": 39.99,
+      "uSales": 218,
+      "uInv": -760,
+      "aSales": 21,
+      "aInv": 459
+    },
+    {
+      "brand": "AKYILDIZ",
+      "name": "AKYILDIZ SAKALLI PATİK",
+      "cost": 15,
+      "price": 49.99,
+      "uSales": 86,
+      "uInv": -687,
+      "aSales": 36,
+      "aInv": 504
+    },
+    {
+      "brand": "AKYILDIZ",
+      "name": "AKYILDIZ ÇOCUK SAKALLI ÇORAP",
+      "cost": 15,
+      "price": 39.99,
+      "uSales": 35,
+      "uInv": -610,
+      "aSales": 16,
+      "aInv": 524
+    },
+    {
+      "brand": "AKYILDIZ",
+      "name": "AKYILDIZ YUMOŞ DESENLİ BERE",
+      "cost": 130,
+      "price": 199.99,
+      "uSales": 15,
+      "uInv": 54,
+      "aSales": 23,
+      "aInv": 101
+    },
+    {
+      "brand": "AKYILDIZ",
+      "name": "AKYILDIZ YÜNLÜ BERE",
+      "cost": 40,
+      "price": 99.99,
+      "uSales": 11,
+      "uInv": 240,
+      "aSales": 17,
+      "aInv": 263
+    },
+    {
+      "brand": "AKYILDIZ",
+      "name": "AKYILDIZ PAMUK BERE",
+      "cost": 40,
+      "price": 99.99,
+      "uSales": 1,
+      "uInv": 475,
+      "aSales": 14,
+      "aInv": 460
+    },
+    {
+      "brand": "AKYILDIZ",
+      "name": "AKYILDIZ YUMOŞ DÜZ BERE",
+      "cost": 110,
+      "price": 199.99,
+      "uSales": 4,
+      "uInv": 16,
+      "aSales": 6,
+      "aInv": 22
+    },
+    {
+      "brand": "GLOSSY",
+      "name": "GLOSSY KAYIK YAKA PARMAK GEÇMELİ UZUN KOL BADİ",
+      "cost": 160,
+      "price": 239.99,
+      "uSales": 45,
+      "uInv": 515,
+      "aSales": 90,
+      "aInv": 426
+    },
+    {
+      "brand": "GLOSSY",
+      "name": "GLOSSY V YAKA PARMAK GEÇMELİ UZUN KOL BADİ",
+      "cost": 160,
+      "price": 239.99,
+      "uSales": 55,
+      "uInv": 605,
+      "aSales": 76,
+      "aInv": 565
+    },
+    {
+      "brand": "GLOSSY",
+      "name": "GLOSSY PARMAK GEÇMELİ UZUN KOL BADİ",
+      "cost": 150,
+      "price": 239.99,
+      "uSales": 44,
+      "uInv": 369,
+      "aSales": 68,
+      "aInv": 205
+    },
+    {
+      "brand": "GLOSSY",
+      "name": "GLOSSY BOĞAZLI PARMAK GEÇMELİ UZUN KOL BADİ",
+      "cost": 165,
+      "price": 239.99,
+      "uSales": 32,
+      "uInv": 114,
+      "aSales": 45,
+      "aInv": 35
+    },
+    {
+      "brand": "GLOSSY",
+      "name": "GLOSSY DÜZ TAKIM",
+      "cost": 510,
+      "price": 699.99,
+      "uSales": 2,
+      "uInv": 31,
+      "aSales": 10,
+      "aInv": 12
+    },
+    {
+      "brand": "GLOSSY",
+      "name": "GLOSSY KAPŞONLU TAKIM",
+      "cost": 560,
+      "price": 699.99,
+      "uSales": 3,
+      "uInv": 23,
+      "aSales": 5,
+      "aInv": 24
+    },
+    {
+      "brand": "GLOSSY",
+      "name": "GLOSSY FERMUARLI TAKIM",
+      "cost": 560,
+      "price": 699.99,
+      "uSales": 0,
+      "uInv": 21,
+      "aSales": 6,
+      "aInv": -1
+    },
+    {
+      "brand": "PASSİON",
+      "name": "PASSİON SÜET DÜĞMELİ GENÇ UZUNKOL PİJAMA TAKIMI",
+      "cost": 220,
+      "price": 319.99,
+      "uSales": 54,
+      "uInv": 509,
+      "aSales": 81,
+      "aInv": 527
+    },
+    {
+      "brand": "PASSİON",
+      "name": "PASSİON SÜET ÇOCUK UZUNKOL PİJAMA TAKIM",
+      "cost": 180,
+      "price": 299.99,
+      "uSales": 53,
+      "uInv": 653,
+      "aSales": 80,
+      "aInv": 662
+    },
+    {
+      "brand": "PASSİON",
+      "name": "PASSİON SÜET BATTAL GENÇ UZUNKOL PİJAMA TAKIMI",
+      "cost": 240,
+      "price": 359.99,
+      "uSales": 45,
+      "uInv": 323,
+      "aSales": 34,
+      "aInv": 393
+    },
+    {
+      "brand": "PASSİON",
+      "name": "PASSİON SÜET TEK ALT",
+      "cost": 70,
+      "price": 99.99,
+      "uSales": 9,
+      "uInv": 380,
+      "aSales": 63,
+      "aInv": 440
+    },
+    {
+      "brand": "ODESE",
+      "name": "ODESE LÜX TERLİK",
+      "cost": 95,
+      "price": 179.99,
+      "uSales": 104,
+      "uInv": 786,
+      "aSales": 33,
+      "aInv": 1327
+    },
+    {
+      "brand": "ODESE",
+      "name": "ODESE PANDUF",
+      "cost": 130,
+      "price": 199.99,
+      "uSales": 74,
+      "uInv": 120,
+      "aSales": 59,
+      "aInv": 386
+    },
+    {
+      "brand": "ODESE",
+      "name": "ODESE TERLİK",
+      "cost": 85,
+      "price": 149.99,
+      "uSales": 72,
+      "uInv": 473,
+      "aSales": 53,
+      "aInv": 430
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25156 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 43,
+      "uInv": 27,
+      "aSales": 7,
+      "aInv": 489
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25504 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 13,
+      "uInv": 385,
+      "aSales": 30,
+      "aInv": 60
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24546 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 25,
+      "uInv": 156,
+      "aSales": 2,
+      "aInv": -3
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 23507 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 1,
+      "uInv": -62,
+      "aSales": 21,
+      "aInv": -18
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 23511 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 16,
+      "uInv": 326,
+      "aSales": 5,
+      "aInv": -89
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24917 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 20,
+      "uInv": 422,
+      "aSales": 0,
+      "aInv": 94
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 22589 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 17,
+      "uInv": 428,
+      "aSales": 1,
+      "aInv": 95
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24909 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 8,
+      "uInv": 128,
+      "aSales": 9,
+      "aInv": -197
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25158 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 16,
+      "uInv": 317,
+      "aSales": 0,
+      "aInv": -1
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24916 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 14,
+      "uInv": 47,
+      "aSales": 2,
+      "aInv": 55
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24537 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 12,
+      "uInv": 423,
+      "aSales": 3,
+      "aInv": -8
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 23506 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 9,
+      "uInv": 650,
+      "aSales": 4,
+      "aInv": 195
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24909-2 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 12,
+      "uInv": 189,
+      "aSales": 0,
+      "aInv": 100
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 23529 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 9,
+      "uInv": 524,
+      "aSales": 2,
+      "aInv": 132
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24909-1 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 11,
+      "uInv": 924,
+      "aSales": 0,
+      "aInv": 99
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25592 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 10,
+      "uInv": 229,
+      "aSales": 0,
+      "aInv": -33
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25610 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 8,
+      "uInv": -51,
+      "aSales": 1,
+      "aInv": 19
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24915 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 7,
+      "uInv": 79,
+      "aSales": 0,
+      "aInv": 79
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25555 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 4,
+      "uInv": 266,
+      "aSales": 2,
+      "aInv": 15
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25533 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 4,
+      "uInv": 38,
+      "aSales": 1,
+      "aInv": -4
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24587 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 1,
+      "uInv": 382,
+      "aSales": 3,
+      "aInv": -3
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 21537 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 0,
+      "uInv": 18,
+      "aSales": 4,
+      "aInv": -103
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 23566 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 0,
+      "uInv": 176,
+      "aSales": 3,
+      "aInv": -21
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24918 BODY",
+      "cost": 42.5,
+      "price": 99.99,
+      "uSales": 3,
+      "uInv": 118,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25562 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 1,
+      "uInv": 99,
+      "aSales": 1,
+      "aInv": 4
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 21564-1 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 2,
+      "uInv": 215,
+      "aSales": 0,
+      "aInv": 14
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25017 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 0,
+      "uInv": -46,
+      "aSales": 1,
+      "aInv": -2
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25564-1 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 1,
+      "uInv": 10,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25519 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 1,
+      "uInv": 14,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25516 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 1,
+      "uInv": -5,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24588 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 1,
+      "uInv": -3,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25018 TEK ALT",
+      "cost": 140,
+      "price": 299.99,
+      "uSales": 0,
+      "uInv": 28,
+      "aSales": 0,
+      "aInv": -5
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25590 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 10,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25588 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 8,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25579 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 4,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25537 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": -20,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25536 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 6,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25525 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 25,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25524 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 13,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25520 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": -9,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25503 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": -4,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 25502 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 6,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24583 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 0,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24563 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 2,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "PONÇİK",
+      "name": "PONÇİK 24529 EŞOFMAN TAKIM",
+      "cost": 300,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": -34,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN SWEAT",
+      "cost": 160,
+      "price": 399.99,
+      "uSales": 44,
+      "uInv": 1205,
+      "aSales": 21,
+      "aInv": 267
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN OYS. EŞOFMAN ALT",
+      "cost": 160,
+      "price": 299.99,
+      "uSales": 22,
+      "uInv": 484,
+      "aSales": 19,
+      "aInv": 195
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7055 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 17,
+      "uInv": 126,
+      "aSales": 9,
+      "aInv": 99
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7130 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 18,
+      "uInv": 891,
+      "aSales": 6,
+      "aInv": 122
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7133 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 16,
+      "uInv": 81,
+      "aSales": 6,
+      "aInv": 36
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7113 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 19,
+      "uInv": 328,
+      "aSales": 3,
+      "aInv": 107
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7050 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 16,
+      "uInv": 172,
+      "aSales": 5,
+      "aInv": 63
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN EŞOFMAN TAKIM",
+      "cost": 320,
+      "price": 399.99,
+      "uSales": 0,
+      "uInv": 357,
+      "aSales": 21,
+      "aInv": 4
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN EŞOFMAN ALT",
+      "cost": 160,
+      "price": 299.99,
+      "uSales": 11,
+      "uInv": 16,
+      "aSales": 10,
+      "aInv": 185
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7125 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 18,
+      "uInv": 86,
+      "aSales": 0,
+      "aInv": 40
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7124 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 10,
+      "uInv": 136,
+      "aSales": 6,
+      "aInv": 54
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7048 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 8,
+      "uInv": 51,
+      "aSales": 2,
+      "aInv": 14
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7019 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 10,
+      "uInv": 625,
+      "aSales": 0,
+      "aInv": 135
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN GİYİM V DEMİR TAKIM",
+      "cost": 250,
+      "price": 499.99,
+      "uSales": 8,
+      "uInv": 27,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN GİYİM BELDEN BAĞLAMALI TAKIM",
+      "cost": 250,
+      "price": 499.99,
+      "uSales": 7,
+      "uInv": 23,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN GİYİM MONT",
+      "cost": 500,
+      "price": 799.99,
+      "uSales": 6,
+      "uInv": 126,
+      "aSales": 0,
+      "aInv": 23
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7028 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 4,
+      "uInv": 19,
+      "aSales": 0,
+      "aInv": 8
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN 3050 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 4,
+      "uInv": 11,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN T7114 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 2,
+      "uInv": 38,
+      "aSales": 0,
+      "aInv": 10
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN EŞOFMAN ALTI U.",
+      "cost": 160,
+      "price": 209.99,
+      "uSales": 2,
+      "uInv": -43,
+      "aSales": 0,
+      "aInv": -1
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN 6833 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 1,
+      "uInv": 6,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN GİYİM DÜĞMELİ TAKIM",
+      "cost": 250,
+      "price": 499.99,
+      "uSales": 1,
+      "uInv": 27,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN SWEAT U.",
+      "cost": 160,
+      "price": 209.99,
+      "uSales": 1,
+      "uInv": -41,
+      "aSales": 0,
+      "aInv": -1
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN 6938 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 0,
+      "uInv": 48,
+      "aSales": 0,
+      "aInv": 32
+    },
+    {
+      "brand": "ADN",
+      "name": "ADN 3053 ERKEK KAZAK",
+      "cost": 145,
+      "price": 299.99,
+      "uSales": 0,
+      "uInv": 16,
+      "aSales": 0,
+      "aInv": 15
+    },
+    {
+      "brand": "ÖZTÜRK Ç.",
+      "name": "Öztürk Ç. TERMAL ERKEK SOKET",
+      "cost": 23,
+      "price": 39.99,
+      "uSales": 154,
+      "uInv": 329,
+      "aSales": 73,
+      "aInv": 582
+    },
+    {
+      "brand": "ÖZTÜRK Ç.",
+      "name": "ÖZTÜRK Ç. TERMAL KADIN SOKET",
+      "cost": 23,
+      "price": 39.99,
+      "uSales": 43,
+      "uInv": 640,
+      "aSales": 42,
+      "aInv": 390
+    },
+    {
+      "brand": "ÖZTÜRK Ç.",
+      "name": "ÖZTÜRK Ç. TERMAL KADIN SOKET RENKLİ",
+      "cost": 23,
+      "price": 39.99,
+      "uSales": 18,
+      "uInv": 162,
+      "aSales": 0,
+      "aInv": 180
+    },
+    {
+      "brand": "ÖZTÜRK Ç.",
+      "name": "ÖZTÜRK Ç. BAYAN PENYE HAVLU PATİK",
+      "cost": 20,
+      "price": 34.99,
+      "uSales": 5,
+      "uInv": 595,
+      "aSales": 12,
+      "aInv": 348
+    },
+    {
+      "brand": "ÖZTÜRK Ç.",
+      "name": "Öztürk Ç. Kadın Bambu Tüylü Orta Konç",
+      "cost": 29.1,
+      "price": 49.99,
+      "uSales": 0,
+      "uInv": 234,
+      "aSales": 2,
+      "aInv": 238
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT 2137 ERKEK RAPORLU İNT. TAKIM",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 83,
+      "uInv": 296,
+      "aSales": 19,
+      "aInv": 343
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT 1633 KADİFE 3LÜ SET",
+      "cost": 430,
+      "price": 709.99,
+      "uSales": 34,
+      "uInv": 27,
+      "aSales": 14,
+      "aInv": 93
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT 2012 DANTELLİ RAPORLU",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 21,
+      "uInv": 224,
+      "aSales": 22,
+      "aInv": 237
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT 2553 KADİFE PİJAMA TAKIM",
+      "cost": 330,
+      "price": 509.99,
+      "uSales": 37,
+      "uInv": 94,
+      "aSales": 6,
+      "aInv": 62
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT 2584 KADİFE DESENLİ PJ. TK",
+      "cost": 350,
+      "price": 509.99,
+      "uSales": 26,
+      "uInv": 125,
+      "aSales": 12,
+      "aInv": 161
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT 2616 KADİFE DÜĞMELİ TAKIM",
+      "cost": 390,
+      "price": 609.99,
+      "uSales": 18,
+      "uInv": 188,
+      "aSales": 8,
+      "aInv": 101
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT 2550 KADİFE DESENLİ DÜĞMELİ TAKIM",
+      "cost": 410,
+      "price": 609.99,
+      "uSales": 14,
+      "uInv": 115,
+      "aSales": 11,
+      "aInv": 136
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT 2615 KADİFE 3LÜ SET DESENLİ",
+      "cost": 450,
+      "price": 709.99,
+      "uSales": 11,
+      "uInv": 135,
+      "aSales": 7,
+      "aInv": 103
+    },
+    {
+      "brand": "GOOD NİGHT",
+      "name": "GOOD NİGHT GN-255 DANTELLİ 5 DÜĞMELİ",
+      "cost": 410,
+      "price": 609.99,
+      "uSales": 4,
+      "uInv": 11,
+      "aSales": 1,
+      "aInv": 26
+    },
+    {
+      "brand": "STAR NOTTİ",
+      "name": "STAR NOTTİ ERKEK UZUN KOL PİJAMA TAKIM",
+      "cost": 140,
+      "price": 209.99,
+      "uSales": 186,
+      "uInv": 378,
+      "aSales": 45,
+      "aInv": 407
+    },
+    {
+      "brand": "STAR NOTTİ",
+      "name": "STAR NOTTİ KADIN GENÇ SÜPREM PİJAMA TAKIMI",
+      "cost": 125,
+      "price": 179.99,
+      "uSales": 62,
+      "uInv": 212,
+      "aSales": 16,
+      "aInv": 41
+    },
+    {
+      "brand": "STAR NOTTİ",
+      "name": "STAR NOTTİ KADIN GENÇ RAPORLU PİJAMA TAKIMI",
+      "cost": 150,
+      "price": 209.99,
+      "uSales": 9,
+      "uInv": 56,
+      "aSales": 28,
+      "aInv": 229
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA DÜĞMELİ SÜET UZUNKOL TAKIM",
+      "cost": 220,
+      "price": 319.99,
+      "uSales": 57,
+      "uInv": 369,
+      "aSales": 60,
+      "aInv": 283
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA KAŞKORSE YAKALI UZUNKOL TAKIM",
+      "cost": 220,
+      "price": 319.99,
+      "uSales": 45,
+      "uInv": 75,
+      "aSales": 43,
+      "aInv": 268
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA BASKILI RAPORLU İNTERLOK UZUNKOL TAKIM",
+      "cost": 155,
+      "price": 209.99,
+      "uSales": 7,
+      "uInv": -46,
+      "aSales": 32,
+      "aInv": -29
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA KAŞKORSE ÇOCUK UZUNKOL YAKALI TAKIM",
+      "cost": 185,
+      "price": 299.99,
+      "uSales": 16,
+      "uInv": 255,
+      "aSales": 13,
+      "aInv": 186
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA GENÇ RAPORLU İNTERLOK UZUNKOL TAKIM",
+      "cost": 160,
+      "price": 209.99,
+      "uSales": 10,
+      "uInv": 110,
+      "aSales": 11,
+      "aInv": 172
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA SÜPREM ERKEK ÇOCUK UZUNKOL TAKIM",
+      "cost": 140,
+      "price": 249.99,
+      "uSales": 8,
+      "uInv": 58,
+      "aSales": 11,
+      "aInv": 30
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA KAŞKORSE BİSİKLET YAKA UZUNKOL TAKIM",
+      "cost": 180,
+      "price": 319.99,
+      "uSales": 7,
+      "uInv": 46,
+      "aSales": 10,
+      "aInv": 55
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA BATTAL KAŞKORSE UZUNKOL YAKALI TAKIM",
+      "cost": 240,
+      "price": 359.99,
+      "uSales": 4,
+      "uInv": 41,
+      "aSales": 3,
+      "aInv": 103
+    },
+    {
+      "brand": "LİLA",
+      "name": "LİLA kullanılmayan ürün",
+      "cost": 220,
+      "price": 319.99,
+      "uSales": 2,
+      "uInv": -94,
+      "aSales": 0,
+      "aInv": -40
+    },
+    {
+      "brand": "KARON",
+      "name": "KARON TRİKO",
+      "cost": 115,
+      "price": 359.99,
+      "uSales": 171,
+      "uInv": 5815,
+      "aSales": 104,
+      "aInv": 1038
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS OYSHO TAYT",
+      "cost": 80,
+      "price": 249.99,
+      "uSales": 89,
+      "uInv": 2631,
+      "aSales": 77,
+      "aInv": 216
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS FERMUARLI ÜST",
+      "cost": 130,
+      "price": 399.99,
+      "uSales": 35,
+      "uInv": 187,
+      "aSales": 8,
+      "aInv": 121
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS ALO TAYT",
+      "cost": 80,
+      "price": 249.99,
+      "uSales": 13,
+      "uInv": 276,
+      "aSales": 10,
+      "aInv": 195
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS FERMUARLI TAYT",
+      "cost": 80,
+      "price": 249.99,
+      "uSales": 9,
+      "uInv": 293,
+      "aSales": 0,
+      "aInv": 22
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS İKİ İPLİK ALT",
+      "cost": 100,
+      "price": 199.99,
+      "uSales": 6,
+      "uInv": 193,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS BARBİE ÜÇ İPLİK TEK ALT",
+      "cost": 100,
+      "price": 299.99,
+      "uSales": 6,
+      "uInv": 30,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS ÜÇ İPLİK ALT",
+      "cost": 100,
+      "price": 299.99,
+      "uSales": 3,
+      "uInv": 17,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS İKİ İPLİK ÜST",
+      "cost": 100,
+      "price": 199.99,
+      "uSales": 1,
+      "uInv": 40,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS ÜÇ İPLİK ÜST",
+      "cost": 100,
+      "price": 299.99,
+      "uSales": 1,
+      "uInv": 45,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS MONT",
+      "cost": 200,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 4,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS FİLELİ TAKIM",
+      "cost": 200,
+      "price": 399.99,
+      "uSales": 0,
+      "uInv": 20,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "MOSS",
+      "name": "MOSS ÜÇ İPLİK TAKIM",
+      "cost": 200,
+      "price": 349.99,
+      "uSales": 0,
+      "uInv": 38,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "BİLDEM MODA",
+      "name": "BİLDEM MODA KAPŞONLU SWEAT U.",
+      "cost": 130,
+      "price": 259.99,
+      "uSales": 154,
+      "uInv": 1254,
+      "aSales": 55,
+      "aInv": 1174
+    },
+    {
+      "brand": "BİLDEM MODA",
+      "name": "BİLDEM MODA SWEAT",
+      "cost": 250,
+      "price": 399.99,
+      "uSales": 4,
+      "uInv": 88,
+      "aSales": 6,
+      "aInv": 68
+    },
+    {
+      "brand": "BİLDEM MODA",
+      "name": "BİLDEM MODA SWEAT U.",
+      "cost": 130,
+      "price": 199.99,
+      "uSales": 1,
+      "uInv": -39,
+      "aSales": 7,
+      "aInv": -76
+    },
+    {
+      "brand": "ASMA",
+      "name": "ASMA İKİ İPLİK ANNE PİJAMA",
+      "cost": 130,
+      "price": 199.99,
+      "uSales": 108,
+      "uInv": 481,
+      "aSales": 64,
+      "aInv": 339
+    },
+    {
+      "brand": "ASMA",
+      "name": "ASMA İKİ İPLİK KADIN PİJAMA",
+      "cost": 130,
+      "price": 199.99,
+      "uSales": 19,
+      "uInv": 682,
+      "aSales": 16,
+      "aInv": 546
+    },
+    {
+      "brand": "ASMA",
+      "name": "ASMA İKİ İPLİK ERKEK PİJAMA",
+      "cost": 140,
+      "price": 209.99,
+      "uSales": 7,
+      "uInv": -355,
+      "aSales": 0,
+      "aInv": -1
+    },
+    {
+      "brand": "HEPYEK",
+      "name": "HEPYEK MİLAN UZUN KOL BİSİKLET YAKA",
+      "cost": 225,
+      "price": 349.99,
+      "uSales": 71,
+      "uInv": 258,
+      "aSales": 52,
+      "aInv": 280
+    },
+    {
+      "brand": "HEPYEK",
+      "name": "HEPYEK KURDELALI UZUNKOL TAKIM",
+      "cost": 225,
+      "price": 349.99,
+      "uSales": 51,
+      "uInv": 275,
+      "aSales": 29,
+      "aInv": 276
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK GÖMLEK",
+      "cost": 100,
+      "price": 249.99,
+      "uSales": 88,
+      "uInv": 677,
+      "aSales": 84,
+      "aInv": -69
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK KETEN GÖMLEK",
+      "cost": 100,
+      "price": 249.99,
+      "uSales": 27,
+      "uInv": 4082,
+      "aSales": 1,
+      "aInv": 1260
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5054 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -54,
+      "aSales": 2,
+      "aInv": -216
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5020 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -3,
+      "aSales": 0,
+      "aInv": -15
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK AMBAR SATEN GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -4,
+      "aSales": 0,
+      "aInv": -25
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5043 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": null,
+      "uInv": null,
+      "aSales": 0,
+      "aInv": 21
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5053 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -22,
+      "aSales": 0,
+      "aInv": -12
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5045 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -1,
+      "aSales": 0,
+      "aInv": 1
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5022 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": 4,
+      "aSales": 0,
+      "aInv": -44
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5019 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": 0,
+      "aSales": 0,
+      "aInv": -56
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5086 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -9,
+      "aSales": 0,
+      "aInv": -23
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 4045 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -11,
+      "aSales": 0,
+      "aInv": -41
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5050 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -9,
+      "aSales": 0,
+      "aInv": -143
+    },
+    {
+      "brand": "CUUK",
+      "name": "CUUK 5052 GÖMLEK",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 0,
+      "uInv": -4,
+      "aSales": 0,
+      "aInv": -154
+    },
+    {
+      "brand": "MODA TAYT",
+      "name": "MODA TAYT KALIN ÇİZGİLİ İSPANYOL UZUNKOL TİŞÖRT",
+      "cost": 240,
+      "price": 399.99,
+      "uSales": 28,
+      "uInv": 63,
+      "aSales": 33,
+      "aInv": 41
+    },
+    {
+      "brand": "MODA TAYT",
+      "name": "MODA TAYT ŞARDONLU İSPANYOL TAYT",
+      "cost": 175,
+      "price": 299.99,
+      "uSales": 40,
+      "uInv": 64,
+      "aSales": 13,
+      "aInv": 166
+    },
+    {
+      "brand": "MODA TAYT",
+      "name": "MODA TAYT İNCE ÇİZGİLİ İSPANYOL UZUNKOL TİŞÖRT",
+      "cost": 240,
+      "price": 399.99,
+      "uSales": 27,
+      "uInv": 267,
+      "aSales": 6,
+      "aInv": 157
+    },
+    {
+      "brand": "MODA TAYT",
+      "name": "MODA TAYT ERKEK KAZAK",
+      "cost": 160,
+      "price": 249.99,
+      "uSales": 25,
+      "uInv": 318,
+      "aSales": 0,
+      "aInv": -3
+    },
+    {
+      "brand": "MODA TAYT",
+      "name": "MODA TAYT ÇİZGİLİ TUNİK",
+      "cost": 290,
+      "price": 399.99,
+      "uSales": 20,
+      "uInv": 87,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "FITCROP",
+      "name": "FITCROP FIT00209 ÇİZGİLİ SWEATSHIRT",
+      "cost": 240,
+      "price": 399.99,
+      "uSales": 39,
+      "uInv": 75,
+      "aSales": 35,
+      "aInv": 76
+    },
+    {
+      "brand": "FITCROP",
+      "name": "FITCROP FIT00187 PİLELİ MODAL PANTOLON",
+      "cost": 325,
+      "price": 549.99,
+      "uSales": 21,
+      "uInv": 213,
+      "aSales": 15,
+      "aInv": 189
+    },
+    {
+      "brand": "FITCROP",
+      "name": "FITCROP FIT00188 PATLI ÇITÇITLI BUZİ UZUN KOL BADİ",
+      "cost": 190,
+      "price": 309.99,
+      "uSales": 0,
+      "uInv": 16,
+      "aSales": 20,
+      "aInv": 53
+    },
+    {
+      "brand": "FITCROP",
+      "name": "FITCROP FIT01601 SLİMFİT İSPANYOL PAÇA ALT",
+      "cost": 220,
+      "price": 349.99,
+      "uSales": 5,
+      "uInv": 12,
+      "aSales": 14,
+      "aInv": 35
+    },
+    {
+      "brand": "FITCROP",
+      "name": "FITCROP FIT00186 KAYIK YAKA MODAL UZUN KOL BLUZ",
+      "cost": 180,
+      "price": 309.99,
+      "uSales": 1,
+      "uInv": 10,
+      "aSales": 4,
+      "aInv": 36
+    },
+    {
+      "brand": "FITCROP",
+      "name": "FITCROP 00194 CROP BİSİKLET YAKA UZUN KOL MODAL",
+      "cost": 180,
+      "price": 309.99,
+      "uSales": 2,
+      "uInv": 44,
+      "aSales": 3,
+      "aInv": 23
+    },
+    {
+      "brand": "OUTLET ER",
+      "name": "OUTLET ER İKİ İPLİK SWEAT",
+      "cost": 290,
+      "price": 499.99,
+      "uSales": 65,
+      "uInv": 369,
+      "aSales": 29,
+      "aInv": 558
+    },
+    {
+      "brand": "OUTLET ER",
+      "name": "OUTLET ER SELANİK SWEAT",
+      "cost": 350,
+      "price": 599.99,
+      "uSales": 9,
+      "uInv": 12,
+      "aSales": 11,
+      "aInv": 64
+    },
+    {
+      "brand": "OUTLET ER",
+      "name": "OUTLET ER FERMUARLI POLAR",
+      "cost": 425,
+      "price": 699.99,
+      "uSales": 5,
+      "uInv": 41,
+      "aSales": 15,
+      "aInv": 52
+    },
+    {
+      "brand": "OUTLET ER",
+      "name": "OUTLET ER YARIM FERMUARLI SWEAT",
+      "cost": 330,
+      "price": 599.99,
+      "uSales": 9,
+      "uInv": 10,
+      "aSales": 3,
+      "aInv": 31
+    },
+    {
+      "brand": "OUTLET ER",
+      "name": "OUTLET ER İKİ İPLİK FERMUARLI TAKIM",
+      "cost": 725,
+      "price": 1249.99,
+      "uSales": 6,
+      "uInv": 29,
+      "aSales": 0,
+      "aInv": 57
+    },
+    {
+      "brand": "UNIQAPP",
+      "name": "UNIQAPP SWEAT",
+      "cost": 70,
+      "price": 299.99,
+      "uSales": 76,
+      "uInv": 2182,
+      "aSales": 26,
+      "aInv": 637
+    },
+    {
+      "brand": "UNIQAPP",
+      "name": "UNIQAPP JOGGER",
+      "cost": 70,
+      "price": 199.99,
+      "uSales": 29,
+      "uInv": 347,
+      "aSales": 3,
+      "aInv": 441
+    },
+    {
+      "brand": "ÇAMAŞIR BAHÇESİ",
+      "name": "ÇAMAŞIR BAHÇESİ ÇOCUK PİJAMA TAKIMI",
+      "cost": 210,
+      "price": 349.99,
+      "uSales": 79,
+      "uInv": 252,
+      "aSales": 51,
+      "aInv": 328
+    },
+    {
+      "brand": "BOOM",
+      "name": "BOOM KULAK AKSESUARLI ŞAPKA",
+      "cost": 130,
+      "price": 199.99,
+      "uSales": 54,
+      "uInv": 372,
+      "aSales": 15,
+      "aInv": 439
+    },
+    {
+      "brand": "BOOM",
+      "name": "BOOM 3702",
+      "cost": 150,
+      "price": 249.99,
+      "uSales": 19,
+      "uInv": 155,
+      "aSales": 13,
+      "aInv": 205
+    },
+    {
+      "brand": "BOOM",
+      "name": "BOOM 3705",
+      "cost": 150,
+      "price": 249.99,
+      "uSales": 2,
+      "uInv": 26,
+      "aSales": 7,
+      "aInv": 37
+    },
+    {
+      "brand": "BOOM",
+      "name": "BOOM 3703",
+      "cost": 150,
+      "price": 249.99,
+      "uSales": 2,
+      "uInv": 187,
+      "aSales": 4,
+      "aInv": 222
+    },
+    {
+      "brand": "VİNKE",
+      "name": "VİNKE ZGR011 BAGI LASTİKLİ ALT",
+      "cost": 370,
+      "price": 549.99,
+      "uSales": 26,
+      "uInv": 33,
+      "aSales": 9,
+      "aInv": 33
+    },
+    {
+      "brand": "VİNKE",
+      "name": "VİNKE 105 3 İPLİK MANŞETLİ ALT",
+      "cost": 340,
+      "price": 549.99,
+      "uSales": 9,
+      "uInv": -9,
+      "aSales": 13,
+      "aInv": 3
+    },
+    {
+      "brand": "VİNKE",
+      "name": "VİNKE DUDAK FİLOTO TAKIM",
+      "cost": 780,
+      "price": 1249.99,
+      "uSales": 11,
+      "uInv": 19,
+      "aSales": 7,
+      "aInv": 26
+    },
+    {
+      "brand": "VİNKE",
+      "name": "VİNKE GN005 GENİŞ PAÇA ALT",
+      "cost": 340,
+      "price": 549.99,
+      "uSales": 8,
+      "uInv": 39,
+      "aSales": 6,
+      "aInv": 38
+    },
+    {
+      "brand": "VİNKE",
+      "name": "VİNKE ÜÇ İPLİK RİBANA ALT",
+      "cost": 340,
+      "price": 549.99,
+      "uSales": 2,
+      "uInv": 23,
+      "aSales": 7,
+      "aInv": 17
+    },
+    {
+      "brand": "HEYÇ",
+      "name": "HEYÇ UZUN KOL BADİ",
+      "cost": 115,
+      "price": 199.99,
+      "uSales": 23,
+      "uInv": 265,
+      "aSales": 71,
+      "aInv": 177
+    },
+    {
+      "brand": "WATKA",
+      "name": "WATKA BOĞAZLI DANTEL UZUNKOL BADİ",
+      "cost": 155,
+      "price": 259.99,
+      "uSales": 31,
+      "uInv": 313,
+      "aSales": 39,
+      "aInv": 257
+    },
+    {
+      "brand": "WATKA",
+      "name": "WATKA KAŞKORSE KEMER BALON EŞOFMAN ALTI",
+      "cost": 310,
+      "price": 549.99,
+      "uSales": 13,
+      "uInv": 79,
+      "aSales": 9,
+      "aInv": 81
+    },
+    {
+      "brand": "NİDA COLLECTİON",
+      "name": "NİDA COLLECTİON ÇİZGİLİ BELİ BÜZGÜLÜ BLUZ",
+      "cost": 230,
+      "price": 399.99,
+      "uSales": 35,
+      "uInv": 243,
+      "aSales": 16,
+      "aInv": 271
+    },
+    {
+      "brand": "NİDA COLLECTİON",
+      "name": "NİDA COLLECTİON İSPANYOL PAÇA ALT",
+      "cost": 210,
+      "price": 349.99,
+      "uSales": 21,
+      "uInv": 42,
+      "aSales": 8,
+      "aInv": 82
+    },
+    {
+      "brand": "BG",
+      "name": "BG BELİ KATLAMALI EŞOFMAN",
+      "cost": 300,
+      "price": 549.99,
+      "uSales": 16,
+      "uInv": 507,
+      "aSales": 10,
+      "aInv": 198
+    },
+    {
+      "brand": "BG",
+      "name": "BG UZUNKOL BADİ",
+      "cost": 195,
+      "price": 349.99,
+      "uSales": 9,
+      "uInv": 182,
+      "aSales": 17,
+      "aInv": 180
+    },
+    {
+      "brand": "BG",
+      "name": "BG ÇİZGİLİ UZUNKOL CROP",
+      "cost": 150,
+      "price": 239.99,
+      "uSales": 8,
+      "uInv": 111,
+      "aSales": 11,
+      "aInv": 49
+    },
+    {
+      "brand": "BG",
+      "name": "BG BOĞAZLI ÇİZGİLİ UZUNKOL CROP",
+      "cost": 150,
+      "price": 239.99,
+      "uSales": 1,
+      "uInv": 117,
+      "aSales": 3,
+      "aInv": 58
+    },
+    {
+      "brand": "ONTU",
+      "name": "ONTU STOPPER PAÇA ÇİFT CEPLİ ALT",
+      "cost": 380,
+      "price": 549.99,
+      "uSales": 14,
+      "uInv": 61,
+      "aSales": 14,
+      "aInv": 57
+    },
+    {
+      "brand": "ONTU",
+      "name": "ONTU TAŞLI ANGEL SWEATSHIRT",
+      "cost": 380,
+      "price": 649.99,
+      "uSales": 10,
+      "uInv": 31,
+      "aSales": 11,
+      "aInv": 20
+    },
+    {
+      "brand": "ONTU",
+      "name": "ONTU 26903 ÜÇ İPLİK ŞARDONLU STOPPER ALT",
+      "cost": 350,
+      "price": 549.99,
+      "uSales": 2,
+      "uInv": 25,
+      "aSales": 6,
+      "aInv": 0
+    },
+    {
+      "brand": "ONTU",
+      "name": "ONTU 26904 KORSE STOPPER PAÇA ALT",
+      "cost": 380,
+      "price": 549.99,
+      "uSales": 1,
+      "uInv": 2,
+      "aSales": 6,
+      "aInv": -16
+    },
+    {
+      "brand": "ONTU",
+      "name": "ONTU TAŞLI YILDIZ SWEATSHIRT",
+      "cost": 380,
+      "price": 649.99,
+      "uSales": 0,
+      "uInv": 6,
+      "aSales": 0,
+      "aInv": 10
+    },
+    {
+      "brand": "GUAVA",
+      "name": "GUAVA MODAL ERKEK UZUNKOL PİJAMA",
+      "cost": 440,
+      "price": 699.99,
+      "uSales": 11,
+      "uInv": 117,
+      "aSales": 10,
+      "aInv": 127
+    },
+    {
+      "brand": "GUAVA",
+      "name": "GUAVA MODAL JAKARLI ERKEK UZUNKOL PİJAMA",
+      "cost": 440,
+      "price": 699.99,
+      "uSales": 14,
+      "uInv": 174,
+      "aSales": 6,
+      "aInv": 149
+    },
+    {
+      "brand": "GUAVA",
+      "name": "GUAVA RELAX ERKEK UZUNKOL PİJAMA",
+      "cost": 400,
+      "price": 699.99,
+      "uSales": 10,
+      "uInv": 79,
+      "aSales": 4,
+      "aInv": 99
+    },
+    {
+      "brand": "GUAVA",
+      "name": "GUAVA SELANİK ERKEK UZUNKOL PİJAMA",
+      "cost": 415,
+      "price": 699.99,
+      "uSales": 1,
+      "uInv": 23,
+      "aSales": 2,
+      "aInv": -6
+    },
+    {
+      "brand": "GUAVA",
+      "name": "GUAVA CLASS PATLI ERKEK UZUNKOL PİJAMA",
+      "cost": 440,
+      "price": 699.99,
+      "uSales": 0,
+      "uInv": 42,
+      "aSales": 1,
+      "aInv": 40
+    },
+    {
+      "brand": "GUAVA",
+      "name": "GUAVA CLASS YAKALI ERKEK UZUNKOL PİJAMA",
+      "cost": 500,
+      "price": 699.99,
+      "uSales": 0,
+      "uInv": 58,
+      "aSales": 0,
+      "aInv": 51
+    },
+    {
+      "brand": "WOLEE",
+      "name": "WOLEE 3122 KURDELALI SWEAT",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 2,
+      "uInv": -5,
+      "aSales": 11,
+      "aInv": -34
+    },
+    {
+      "brand": "WOLEE",
+      "name": "WOLEE 3121 ALT ÇAPRAZ SWEAT",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 6,
+      "uInv": 9,
+      "aSales": 5,
+      "aInv": 55
+    },
+    {
+      "brand": "WOLEE",
+      "name": "WOLEE 3128 METAL DÜĞMELİ SWEAT",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 5,
+      "uInv": 19,
+      "aSales": 3,
+      "aInv": 27
+    },
+    {
+      "brand": "WOLEE",
+      "name": "WOLEE 3132 BİYELİ YAKALI UZUNKOL SWEAT",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 4,
+      "uInv": 43,
+      "aSales": 3,
+      "aInv": 37
+    },
+    {
+      "brand": "WOLEE",
+      "name": "WOLEE ÜÇ ÜPLİK ŞARDONLU FERMUARLI",
+      "cost": 350,
+      "price": 559.99,
+      "uSales": 2,
+      "uInv": 42,
+      "aSales": 5,
+      "aInv": 42
+    },
+    {
+      "brand": "WOLEE",
+      "name": "WOLEE BAYAN 0 YAKA DÜZ",
+      "cost": 150,
+      "price": 249.99,
+      "uSales": 6,
+      "uInv": 63,
+      "aSales": 1,
+      "aInv": 42
+    },
+    {
+      "brand": "WOLEE",
+      "name": "WOLEE 3117 PİLELİ UZUNKOL SWEAT",
+      "cost": 230,
+      "price": 359.99,
+      "uSales": 2,
+      "uInv": 35,
+      "aSales": 1,
+      "aInv": 41
+    },
+    {
+      "brand": "WOLEE",
+      "name": "WOLEE 3130 PLİSELİ UZUNKOL SWEAT",
+      "cost": 330,
+      "price": 359.99,
+      "uSales": 1,
+      "uInv": 66,
+      "aSales": 1,
+      "aInv": 71
+    },
+    {
+      "brand": "YAĞMUR",
+      "name": "YAĞMUR DESENLİ WAFFLE TK.",
+      "cost": 210,
+      "price": 319.99,
+      "uSales": 26,
+      "uInv": 82,
+      "aSales": 14,
+      "aInv": 29
+    },
+    {
+      "brand": "YAĞMUR",
+      "name": "YAĞMUR DÜZ WAFFLE TK.",
+      "cost": 210,
+      "price": 319.99,
+      "uSales": 6,
+      "uInv": 22,
+      "aSales": 11,
+      "aInv": 16
+    },
+    {
+      "brand": "POLO SPEED",
+      "name": "POLO SPEED 0641 ADDAS ERKEK ALT LYC DÜZ PAÇA",
+      "cost": 300,
+      "price": 549.99,
+      "uSales": 9,
+      "uInv": 16,
+      "aSales": 6,
+      "aInv": 35
+    },
+    {
+      "brand": "POLO SPEED",
+      "name": "POLO SPEED 0662 ERKEK ALT",
+      "cost": 300,
+      "price": 549.99,
+      "uSales": 5,
+      "uInv": 27,
+      "aSales": 5,
+      "aInv": 38
+    },
+    {
+      "brand": "POLO SPEED",
+      "name": "POLO SPEED 0638 DALGIÇ ERKEK ALT ADİDAS",
+      "cost": 300,
+      "price": 549.99,
+      "uSales": 6,
+      "uInv": 17,
+      "aSales": 3,
+      "aInv": 15
+    },
+    {
+      "brand": "POLO SPEED",
+      "name": "POLO SPEED 0589 UNDER DİZ FERMUARLI CEP ERK ALT LYC",
+      "cost": 300,
+      "price": 549.99,
+      "uSales": 2,
+      "uInv": 39,
+      "aSales": 4,
+      "aInv": 60
+    },
+    {
+      "brand": "POLO SPEED",
+      "name": "POLO SPEED 0642 ÜÇ İPLİK ALT MANŞETLİ ADİDAS",
+      "cost": 350,
+      "price": 549.99,
+      "uSales": 1,
+      "uInv": 3,
+      "aSales": 3,
+      "aInv": -1
+    },
+    {
+      "brand": "POLO SPEED",
+      "name": "POLO SPEED 0618 DUBLE FACE ALT",
+      "cost": 380,
+      "price": 549.99,
+      "uSales": 2,
+      "uInv": 7,
+      "aSales": 2,
+      "aInv": 19
+    },
+    {
+      "brand": "POLO SPEED",
+      "name": "POLO SPEED 0670 ERKEK ALT",
+      "cost": 300,
+      "price": 549.99,
+      "uSales": 2,
+      "uInv": 2,
+      "aSales": 0,
+      "aInv": 22
+    },
+    {
+      "brand": "REWCO",
+      "name": "REWCO 5040 PARMAK GEÇMELİ UZUNKOL BADİ",
+      "cost": 155,
+      "price": 239.99,
+      "uSales": 21,
+      "uInv": 94,
+      "aSales": 13,
+      "aInv": 84
+    },
+    {
+      "brand": "HFR",
+      "name": "HFR ÇIMALI MODAL UZUNKOL TAKIM",
+      "cost": 500,
+      "price": 699.99,
+      "uSales": 7,
+      "uInv": 21,
+      "aSales": 4,
+      "aInv": 35
+    },
+    {
+      "brand": "HFR",
+      "name": "HFR PL UZUNKOL TAKIM",
+      "cost": 550,
+      "price": 699.99,
+      "uSales": 8,
+      "uInv": -6,
+      "aSales": 2,
+      "aInv": 27
+    },
+    {
+      "brand": "HFR",
+      "name": "HFR PL FERMUARLI UZUNKOL TAKIM",
+      "cost": 550,
+      "price": 699.99,
+      "uSales": 0,
+      "uInv": 13,
+      "aSales": 9,
+      "aInv": 23
+    },
+    {
+      "brand": "HFR",
+      "name": "HFR PL GARNİLİ PANTOLON",
+      "cost": 260,
+      "price": 409.99,
+      "uSales": 0,
+      "uInv": 17,
+      "aSales": 4,
+      "aInv": 35
+    },
+    {
+      "brand": "VİYA",
+      "name": "VİYA 6055 TAKIM",
+      "cost": 550,
+      "price": 699.99,
+      "uSales": 8,
+      "uInv": 49,
+      "aSales": 7,
+      "aInv": 60
+    },
+    {
+      "brand": "VİYA",
+      "name": "VİYA ÖNÜ BAĞLAMALI TAKIM",
+      "cost": 650,
+      "price": 699.99,
+      "uSales": 1,
+      "uInv": 1,
+      "aSales": 5,
+      "aInv": 10
+    },
+    {
+      "brand": "VİYA",
+      "name": "VİYA 7042 TAKIM",
+      "cost": 550,
+      "price": 699.99,
+      "uSales": 2,
+      "uInv": 10,
+      "aSales": 2,
+      "aInv": 6
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S - 1075 SELANİK B",
+      "cost": 320,
+      "price": 499.99,
+      "uSales": 5,
+      "uInv": 24,
+      "aSales": 1,
+      "aInv": 47
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S - 1073 SELANİK",
+      "cost": 320,
+      "price": 499.99,
+      "uSales": 3,
+      "uInv": 160,
+      "aSales": 3,
+      "aInv": -12
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S - 1072 SELANİK",
+      "cost": 320,
+      "price": 499.99,
+      "uSales": 2,
+      "uInv": 69,
+      "aSales": 2,
+      "aInv": -8
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1013",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 4,
+      "uInv": -101,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S - 1074 SELANİK",
+      "cost": 320,
+      "price": 499.99,
+      "uSales": 2,
+      "uInv": -19,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1012",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 1,
+      "uInv": -38,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1011",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 1,
+      "uInv": -55,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1010",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 1,
+      "uInv": 0,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S 1080 OYSHO",
+      "cost": 360,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 0,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1006",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 5,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1001",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": -21,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S - 1079 APL SELANİK",
+      "cost": 320,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 87,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S - 1078 SELANİK APL",
+      "cost": 320,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 51,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S - 1077 SELANİK PL",
+      "cost": 320,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 26,
+      "aSales": 0,
+      "aInv": 48
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S - 1076 SELANİK BLK",
+      "cost": 320,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 63,
+      "aSales": 0,
+      "aInv": 47
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN P - 2047 AZE",
+      "cost": 450,
+      "price": 699.99,
+      "uSales": 0,
+      "uInv": 3,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN 6676 ULTRA",
+      "cost": 450,
+      "price": 699.99,
+      "uSales": 0,
+      "uInv": 13,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN 6670 BRİAN",
+      "cost": 450,
+      "price": 699.99,
+      "uSales": 0,
+      "uInv": 2,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN 6723 CENTRAL",
+      "cost": 500,
+      "price": 749.99,
+      "uSales": 0,
+      "uInv": 0,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1004",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 6,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1009",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 4,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1008",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 1,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1005",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": -36,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1003",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 1,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1002",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 10,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN SQ 1000",
+      "cost": 310,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 0,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S 1089 EDERSON",
+      "cost": 360,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 19,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S 1083 SEW",
+      "cost": 340,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 3,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S 1082 BHR",
+      "cost": 360,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 19,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "QUICK MEN",
+      "name": "QUICK MEN S1081 RTA",
+      "cost": 360,
+      "price": 499.99,
+      "uSales": 0,
+      "uInv": 5,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "FRAGMAN",
+      "name": "FRAGMAN OMUZU DÜŞÜK BLUZ",
+      "cost": 100,
+      "price": 309.99,
+      "uSales": 11,
+      "uInv": 202,
+      "aSales": 11,
+      "aInv": 83
+    },
+    {
+      "brand": "ENNE",
+      "name": "ENNE UZUN KOL OYSHO TUNİK",
+      "cost": 260,
+      "price": 399.99,
+      "uSales": 16,
+      "uInv": 96,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ENNE",
+      "name": "ENNE UZUN KOL DÜZ TAKIM",
+      "cost": 465,
+      "price": 699.99,
+      "uSales": 2,
+      "uInv": 14,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ENNE",
+      "name": "ENNE UZUN KOL ÇIMALI TAKIM",
+      "cost": 465,
+      "price": 699.99,
+      "uSales": 2,
+      "uInv": 16,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "LUBBON",
+      "name": "LUBBON ERKEK GABARDİN YARI LASTİK PNT",
+      "cost": 470,
+      "price": 749.99,
+      "uSales": 7,
+      "uInv": 99,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "LUBBON",
+      "name": "LUBBON ERKEK DİAGONAL PNT",
+      "cost": 470,
+      "price": 749.99,
+      "uSales": 5,
+      "uInv": 45,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "LUBBON",
+      "name": "LUBBON ERKEK KALIN DUBLE PAÇA PNT",
+      "cost": 470,
+      "price": 749.99,
+      "uSales": 4,
+      "uInv": 90,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "DESTİNA",
+      "name": "DESTİNA 27156 SÜZENE NAKIŞLI 3 İPLİK ŞARDONSUZ SWEAT",
+      "cost": 320,
+      "price": 399.99,
+      "uSales": 8,
+      "uInv": 25,
+      "aSales": 2,
+      "aInv": 19
+    },
+    {
+      "brand": "DESTİNA",
+      "name": "DESTİNA 27173 ÇİZGİLİ RİBANA KUMAŞ TUNİK",
+      "cost": 235,
+      "price": 399.99,
+      "uSales": 1,
+      "uInv": 39,
+      "aSales": 1,
+      "aInv": 61
+    },
+    {
+      "brand": "DESTİNA",
+      "name": "DESTİNA 261097 YANLARI YIRTMAÇ DETAYLI BİSİKLET YAKA TUNİK",
+      "cost": 235,
+      "price": 399.99,
+      "uSales": 1,
+      "uInv": 31,
+      "aSales": 1,
+      "aInv": 32
+    },
+    {
+      "brand": "BOLERO",
+      "name": "BOLERO 2'Lİ KIŞLIK EV ÇORABI",
+      "cost": 90,
+      "price": 149.99,
+      "uSales": 0,
+      "uInv": 5,
+      "aSales": 12,
+      "aInv": -12
+    },
+    {
+      "brand": "ATS",
+      "name": "ATS 007 MODAL BALON EŞOFMAN",
+      "cost": 310,
+      "price": 449.99,
+      "uSales": 5,
+      "uInv": 12,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ATS",
+      "name": "ATS 4291 PİLELİ PANTOLON YENİ",
+      "cost": 395,
+      "price": 549.99,
+      "uSales": 3,
+      "uInv": 9,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ATS",
+      "name": "ATS 3505 ÜÇ İPLİK KATLAMALI EŞOFMAN",
+      "cost": 425,
+      "price": 599.99,
+      "uSales": 3,
+      "uInv": 10,
+      "aSales": 0,
+      "aInv": -7
+    },
+    {
+      "brand": "ATS",
+      "name": "ATS 5150 BALON EŞOFMAN",
+      "cost": 395,
+      "price": 549.99,
+      "uSales": 1,
+      "uInv": 5,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "ATS",
+      "name": "ATS 1031 AL V YAKA KAPŞ TAKIM",
+      "cost": 640,
+      "price": 699.99,
+      "uSales": 0,
+      "uInv": 32,
+      "aSales": null,
+      "aInv": null
+    },
+    {
+      "brand": "DROCK",
+      "name": "DROCK 2706 PELUŞ SWEAT",
+      "cost": 490,
+      "price": 499.99,
+      "uSales": 1,
+      "uInv": 6,
+      "aSales": 5,
+      "aInv": 1
+    }
+  ]
+}

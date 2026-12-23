@@ -1,0 +1,35 @@
+# Node / Vite / Vue
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+
+# .NET / ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+appsettings.Production.json
+appsettings.Local.json
+
+# SQL Server LocalDB / Data
+*.mdf
+*.ldf
+*.ndf
+*.bak
+
+# Logs & Temp
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+Thumbs.db
+.DS_Store
