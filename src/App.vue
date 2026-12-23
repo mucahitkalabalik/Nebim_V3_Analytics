@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, watch, onMounted } from 'vue'
+import { ref, computed, watch, onMounted } from "vue";
 import {
   LayoutDashboard,
   Layers,
@@ -17,273 +17,324 @@ import {
   KeyRound,
   Loader2,
   Database,
-} from 'lucide-vue-next'
-import { enrichProducts, aggregateBrands, computeSummary } from './utils/analytics'
-import { api } from './utils/api'
-import OverviewView from './components/OverviewView.vue'
-import BrandsView from './components/BrandsView.vue'
-import ProductsView from './components/ProductsView.vue'
-import AlertsView from './components/AlertsView.vue'
-import BrandDetailDrawer from './components/BrandDetailDrawer.vue'
-import ImportModal from './components/ImportModal.vue'
-import LoginView from './components/LoginView.vue'
-import AdminUsersView from './components/AdminUsersView.vue'
-import ReportsHistoryModal from './components/ReportsHistoryModal.vue'
+} from "lucide-vue-next";
+import {
+  enrichProducts,
+  aggregateBrands,
+  computeSummary,
+} from "./utils/analytics";
+import { api } from "./utils/api";
+import OverviewView from "./components/OverviewView.vue";
+import BrandsView from "./components/BrandsView.vue";
+import ProductsView from "./components/ProductsView.vue";
+import AlertsView from "./components/AlertsView.vue";
+import BrandDetailDrawer from "./components/BrandDetailDrawer.vue";
+import ImportModal from "./components/ImportModal.vue";
+import LoginView from "./components/LoginView.vue";
+import AdminUsersView from "./components/AdminUsersView.vue";
+import ReportsHistoryModal from "./components/ReportsHistoryModal.vue";
 
 // Auth state
-const authChecked = ref(false)
-const currentUser = ref(null)
+const authChecked = ref(false);
+const currentUser = ref(null);
 
 // Data state from SQL Server
-const reportsList = ref([])
-const activeReportId = ref(null)
-const rows = ref([])
+const reportsList = ref([]);
+const activeReportId = ref(null);
+const rows = ref([]);
 const meta = ref({
-  fileName: '—',
-  title: 'Yükleniyor…',
+  fileName: "—",
+  title: "Yükleniyor…",
   periodDays: 7,
-  source: 'SQL Server',
+  source: "SQL Server",
   scopedStoreCode: null,
   stores: [
-    { id: 'umraniye', code: '3401', name: 'Ümraniye Mağazası', shortName: 'Ümraniye', color: '#4F46E5' },
-    { id: 'avcilar', code: '3402', name: 'Avcılar Mağazası', shortName: 'Avcılar', color: '#0D9488' },
+    {
+      id: "umraniye",
+      code: "3401",
+      name: "Ümraniye Mağazası",
+      shortName: "Ümraniye",
+      color: "#4F46E5",
+    },
+    {
+      id: "avcilar",
+      code: "3402",
+      name: "Avcılar Mağazası",
+      shortName: "Avcılar",
+      color: "#0D9488",
+    },
   ],
-})
-const dataLoading = ref(false)
-const dataError = ref('')
-const toastMsg = ref('')
+});
+const dataLoading = ref(false);
+const dataError = ref("");
+const toastMsg = ref("");
 
 // UI state
-const activeView = ref('overview') // 'overview' | 'brands' | 'products' | 'alerts' | 'admin'
-const alertsInitialTab = ref('negative')
-const selectedBrandName = ref(null)
-const importOpen = ref(false)
-const historyOpen = ref(false)
-const passwordModalOpen = ref(false)
-const mobileMenuOpen = ref(false)
-const isDark = ref(false)
+const activeView = ref("overview"); // 'overview' | 'brands' | 'products' | 'alerts' | 'admin'
+const alertsInitialTab = ref("negative");
+const selectedBrandName = ref(null);
+const importOpen = ref(false);
+const historyOpen = ref(false);
+const passwordModalOpen = ref(false);
+const mobileMenuOpen = ref(false);
+const isDark = ref(false);
 
 // Change password form
-const cpCurrent = ref('')
-const cpNew = ref('')
-const cpMsg = ref({ type: '', text: '' })
+const cpCurrent = ref("");
+const cpNew = ref("");
+const cpMsg = ref({ type: "", text: "" });
 
-const canUpload = computed(() => ['Admin', 'Manager'].includes(currentUser.value?.role))
-const isAdmin = computed(() => currentUser.value?.role === 'Admin')
+const canUpload = computed(() =>
+  ["Admin", "Manager"].includes(currentUser.value?.role),
+);
+const isAdmin = computed(() => currentUser.value?.role === "Admin");
 
 onMounted(async () => {
-  const saved = localStorage.getItem('nebim-theme')
-  if (saved === 'dark') {
-    isDark.value = true
-  } else if (saved === 'light') {
-    isDark.value = false
+  const saved = localStorage.getItem("nebim-theme");
+  if (saved === "dark") {
+    isDark.value = true;
+  } else if (saved === "light") {
+    isDark.value = false;
   } else {
-    isDark.value = window.matchMedia?.('(prefers-color-scheme: dark)').matches || false
+    isDark.value =
+      window.matchMedia?.("(prefers-color-scheme: dark)").matches || false;
   }
-  applyTheme()
-  await bootstrapSession()
-})
+  applyTheme();
+  await bootstrapSession();
+});
 
 function applyTheme() {
-  document.documentElement.classList.toggle('dark', isDark.value)
-  localStorage.setItem('nebim-theme', isDark.value ? 'dark' : 'light')
+  document.documentElement.classList.toggle("dark", isDark.value);
+  localStorage.setItem("nebim-theme", isDark.value ? "dark" : "light");
 }
 
 function toggleTheme() {
-  isDark.value = !isDark.value
-  applyTheme()
+  isDark.value = !isDark.value;
+  applyTheme();
 }
 
 function notify(text) {
-  toastMsg.value = text
+  toastMsg.value = text;
   setTimeout(() => {
-    if (toastMsg.value === text) toastMsg.value = ''
-  }, 4500)
+    if (toastMsg.value === text) toastMsg.value = "";
+  }, 4500);
 }
 
 async function bootstrapSession() {
   try {
-    const user = await api.getMe()
-    currentUser.value = user
-    await loadReports()
+    const user = await api.getMe();
+    currentUser.value = user;
+    await loadReports();
   } catch {
-    currentUser.value = null
+    currentUser.value = null;
   } finally {
-    authChecked.value = true
+    authChecked.value = true;
   }
 }
 
 async function onAuthenticated(user) {
-  currentUser.value = user
-  activeView.value = 'overview'
-  await loadReports()
+  currentUser.value = user;
+  activeView.value = "overview";
+  await loadReports();
 }
 
 async function loadReports(selectId = null) {
-  dataLoading.value = true
-  dataError.value = ''
+  dataLoading.value = true;
+  dataError.value = "";
   try {
-    const list = await api.listReports()
-    reportsList.value = list
+    const list = await api.listReports();
+    reportsList.value = list;
     if (list.length > 0) {
-      const targetId = selectId && list.some((r) => r.id === selectId) ? selectId : list[0].id
-      await loadReportData(targetId)
+      const targetId =
+        selectId && list.some((r) => r.id === selectId) ? selectId : list[0].id;
+      await loadReportData(targetId);
     } else {
-      rows.value = []
-      activeReportId.value = null
+      rows.value = [];
+      activeReportId.value = null;
     }
   } catch (err) {
     if (err?.status === 401) {
-      currentUser.value = null
+      currentUser.value = null;
     } else {
-      dataError.value = err?.message || 'Rapor listesi sunucudan alınamadı.'
+      dataError.value = err?.message || "Rapor listesi sunucudan alınamadı.";
     }
   } finally {
-    dataLoading.value = false
+    dataLoading.value = false;
   }
 }
 
 async function loadReportData(reportId) {
-  dataLoading.value = true
-  dataError.value = ''
+  dataLoading.value = true;
+  dataError.value = "";
   try {
-    const data = await api.getReportData(reportId)
-    rows.value = data.rows
-    meta.value = data.meta
-    activeReportId.value = reportId
-    selectedBrandName.value = null
+    const data = await api.getReportData(reportId);
+    rows.value = data.rows;
+    meta.value = data.meta;
+    activeReportId.value = reportId;
+    selectedBrandName.value = null;
   } catch (err) {
     if (err?.status === 401) {
-      currentUser.value = null
+      currentUser.value = null;
     } else {
-      dataError.value = err?.message || 'Rapor verisi yüklenemedi.'
+      dataError.value = err?.message || "Rapor verisi yüklenemedi.";
     }
   } finally {
-    dataLoading.value = false
+    dataLoading.value = false;
   }
 }
 
 async function onReportUploaded(result) {
-  notify(`"${result.reportId}" numaralı haftalık rapor SQL Server'a kaydedildi (${result.skuCount} SKU).`)
-  await loadReports(result.reportId)
-  activeView.value = 'overview'
+  notify(
+    `"${result.reportId}" numaralı haftalık rapor SQL Server'a kaydedildi (${result.skuCount} SKU).`,
+  );
+  await loadReports(result.reportId);
+  activeView.value = "overview";
 }
 
 async function onReportDeleted(deletedId) {
-  notify('Rapor veritabanından silindi.')
-  const nextId = activeReportId.value === deletedId ? null : activeReportId.value
-  await loadReports(nextId)
+  notify("Rapor veritabanından silindi.");
+  const nextId =
+    activeReportId.value === deletedId ? null : activeReportId.value;
+  await loadReports(nextId);
 }
 
 async function handleLogout() {
   try {
-    await api.logout()
+    await api.logout();
   } catch {
     // ignore
   }
-  currentUser.value = null
-  rows.value = []
-  reportsList.value = []
-  activeReportId.value = null
-  selectedBrandName.value = null
+  currentUser.value = null;
+  rows.value = [];
+  reportsList.value = [];
+  activeReportId.value = null;
+  selectedBrandName.value = null;
 }
 
 async function handleChangePassword() {
-  cpMsg.value = { type: '', text: '' }
+  cpMsg.value = { type: "", text: "" };
   try {
-    await api.changePassword(cpCurrent.value, cpNew.value)
-    cpMsg.value = { type: 'success', text: 'Şifreniz başarıyla güncellendi.' }
-    cpCurrent.value = ''
-    cpNew.value = ''
+    await api.changePassword(cpCurrent.value, cpNew.value);
+    cpMsg.value = { type: "success", text: "Şifreniz başarıyla güncellendi." };
+    cpCurrent.value = "";
+    cpNew.value = "";
     setTimeout(() => {
-      passwordModalOpen.value = false
-      cpMsg.value = { type: '', text: '' }
-    }, 1200)
+      passwordModalOpen.value = false;
+      cpMsg.value = { type: "", text: "" };
+    }, 1200);
   } catch (err) {
-    cpMsg.value = { type: 'error', text: err?.message || 'Şifre güncellenemedi.' }
+    cpMsg.value = {
+      type: "error",
+      text: err?.message || "Şifre güncellenemedi.",
+    };
   }
 }
 
-const products = computed(() => enrichProducts(rows.value, meta.value.periodDays || 7))
-const brands = computed(() => aggregateBrands(products.value, meta.value.periodDays || 7))
-const summary = computed(() => computeSummary(products.value, meta.value.periodDays || 7))
+const products = computed(() =>
+  enrichProducts(rows.value, meta.value.periodDays || 7),
+);
+const brands = computed(() =>
+  aggregateBrands(products.value, meta.value.periodDays || 7),
+);
+const summary = computed(() =>
+  computeSummary(products.value, meta.value.periodDays || 7),
+);
 
 const selectedBrand = computed(() =>
   selectedBrandName.value
     ? brands.value.find((b) => b.brand === selectedBrandName.value) || null
-    : null
-)
+    : null,
+);
 
 const navItems = computed(() => {
   const items = [
-    { id: 'overview', label: 'Genel Bakış', icon: LayoutDashboard },
-    { id: 'brands', label: 'Marka Analizi', icon: Layers, badge: brands.value.length },
-    { id: 'products', label: 'Ürün Tablosu', icon: Table2, badge: products.value.length },
+    { id: "overview", label: "Genel Bakış", icon: LayoutDashboard },
     {
-      id: 'alerts',
-      label: 'Stok & Uyarılar',
+      id: "brands",
+      label: "Marka Analizi",
+      icon: Layers,
+      badge: brands.value.length,
+    },
+    {
+      id: "products",
+      label: "Ürün Tablosu",
+      icon: Table2,
+      badge: products.value.length,
+    },
+    {
+      id: "alerts",
+      label: "Stok & Uyarılar",
       icon: BellRing,
       badge: summary.value.negativeCount + summary.value.transferCount,
       alert: summary.value.negativeCount > 0,
     },
-  ]
+  ];
   if (isAdmin.value) {
-    items.push({ id: 'admin', label: 'Kullanıcı & Güvenlik', icon: ShieldCheck })
+    items.push({
+      id: "admin",
+      label: "Kullanıcı & Güvenlik",
+      icon: ShieldCheck,
+    });
   }
-  return items
-})
+  return items;
+});
 
 const viewTitle = computed(() => {
   const map = {
     overview: {
-      title: 'Satış ve Envanter Özeti',
+      title: "Satış ve Envanter Özeti",
       sub: `${meta.value.title || meta.value.fileName} · ${meta.value.periodDays} günlük SQL Server verisi`,
     },
     brands: {
-      title: 'Marka Analizi',
+      title: "Marka Analizi",
       sub: `${brands.value.length} marka · Ciro, brüt kâr, marj ve şube dengesi karşılaştırması`,
     },
     products: {
-      title: 'Tüm Ürünler',
+      title: "Tüm Ürünler",
       sub: `${products.value.length} SKU · Gelişmiş arama, filtreleme, sıralama ve Excel çıktısı`,
     },
     alerts: {
-      title: 'Stok & Transfer Merkezi',
-      sub: 'Negatif stok tespiti, şubeler arası transfer önerileri ve atıl/kritik stok takibi',
+      title: "Stok & Transfer Merkezi",
+      sub: "Negatif stok tespiti, şubeler arası transfer önerileri ve atıl/kritik stok takibi",
     },
     admin: {
-      title: 'Kullanıcı & Güvenlik Yönetimi',
-      sub: 'Rol bazlı yetkilendirme (Admin / Manager / Viewer), şube kısıtı ve denetim günlüğü',
+      title: "Kullanıcı & Güvenlik Yönetimi",
+      sub: "Rol bazlı yetkilendirme (Admin / Manager / Viewer), şube kısıtı ve denetim günlüğü",
     },
-  }
-  return map[activeView.value] || map.overview
-})
+  };
+  return map[activeView.value] || map.overview;
+});
 
 const roleBadgeClass = computed(() => {
-  if (currentUser.value?.role === 'Admin') return 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
-  if (currentUser.value?.role === 'Manager') return 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300'
-  return 'bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-200'
-})
+  if (currentUser.value?.role === "Admin")
+    return "bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300";
+  if (currentUser.value?.role === "Manager")
+    return "bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300";
+  return "bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-200";
+});
 
 function navigate(view) {
-  activeView.value = view
-  mobileMenuOpen.value = false
+  activeView.value = view;
+  mobileMenuOpen.value = false;
 }
 
-function openAlerts(tab = 'negative') {
-  alertsInitialTab.value = tab
-  activeView.value = 'alerts'
-  mobileMenuOpen.value = false
+function openAlerts(tab = "negative") {
+  alertsInitialTab.value = tab;
+  activeView.value = "alerts";
+  mobileMenuOpen.value = false;
 }
 
 watch(activeView, () => {
-  window.scrollTo({ top: 0, behavior: 'smooth' })
-})
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
 </script>
 
 <template>
   <!-- İlk oturum kontrolü -->
-  <div v-if="!authChecked" class="flex min-h-screen items-center justify-center bg-[#F6F7FB] dark:bg-[#0B0F19]">
+  <div
+    v-if="!authChecked"
+    class="flex min-h-screen items-center justify-center bg-[#F6F7FB] dark:bg-[#0B0F19]"
+  >
     <div class="flex items-center gap-3 text-sm font-semibold text-slate-500">
       <Loader2 class="h-5 w-5 animate-spin text-indigo-600" />
       <span>Oturum doğrulanıyor…</span>
@@ -294,29 +345,40 @@ watch(activeView, () => {
   <LoginView v-else-if="!currentUser" @authenticated="onAuthenticated" />
 
   <!-- Ana Panel -->
-  <div v-else class="flex min-h-screen bg-[#F6F7FB] text-slate-900 dark:bg-[#0B0F19] dark:text-slate-100">
+  <div
+    v-else
+    class="flex min-h-screen bg-[#F6F7FB] text-slate-900 dark:bg-[#0B0F19] dark:text-slate-100"
+  >
     <!-- Desktop Sidebar -->
     <aside
       class="sticky top-0 hidden h-screen w-64 shrink-0 flex-col border-r border-slate-200/80 bg-white lg:flex dark:border-slate-800 dark:bg-slate-900"
     >
-      <div class="flex items-center gap-3 border-b border-slate-100 px-5 py-5 dark:border-slate-800">
+      <div
+        class="flex items-center gap-3 border-b border-slate-100 px-5 py-5 dark:border-slate-800"
+      >
         <div
           class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-teal-500 text-white shadow-md shadow-indigo-500/20"
         >
           <FileSpreadsheet class="h-5 w-5" />
         </div>
         <div>
-          <h1 class="font-display text-sm font-extrabold tracking-tight text-slate-900 dark:text-white">
-            Nebim V3 Analytics
+          <h1
+            class="font-display text-sm font-extrabold tracking-tight text-slate-900 dark:text-white"
+          >
+            Seni seviyom Medo !!!!
           </h1>
-          <p class="flex items-center gap-1 text-[10px] font-semibold text-emerald-600 dark:text-emerald-400">
+          <p
+            class="flex items-center gap-1 text-[10px] font-semibold text-emerald-600 dark:text-emerald-400"
+          >
             <Database class="h-2.5 w-2.5" /> SQL Server Bağlı
           </p>
         </div>
       </div>
 
       <nav class="flex-1 space-y-1 p-3">
-        <p class="px-3 pb-1.5 pt-2 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+        <p
+          class="px-3 pb-1.5 pt-2 text-[10px] font-bold uppercase tracking-wider text-slate-400"
+        >
           Menü
         </p>
         <button
@@ -341,8 +403,8 @@ watch(activeView, () => {
               activeView === item.id
                 ? 'bg-white/20 text-white'
                 : item.alert
-                ? 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
-                : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
+                  ? 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
+                  : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
             ]"
           >
             {{ item.badge }}
@@ -351,16 +413,22 @@ watch(activeView, () => {
       </nav>
 
       <!-- Kullanıcı & Aksiyonlar -->
-      <div class="space-y-2.5 border-t border-slate-100 p-4 dark:border-slate-800">
+      <div
+        class="space-y-2.5 border-t border-slate-100 p-4 dark:border-slate-800"
+      >
         <button
           @click="historyOpen = true"
           class="flex w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
         >
           <span class="flex items-center gap-2">
-            <Calendar class="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" />
+            <Calendar
+              class="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400"
+            />
             Haftalık Arşiv
           </span>
-          <span class="tabular-nums rounded-full bg-slate-200 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 dark:bg-slate-700 dark:text-slate-200">
+          <span
+            class="tabular-nums rounded-full bg-slate-200 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 dark:bg-slate-700 dark:text-slate-200"
+          >
             {{ reportsList.length }}
           </span>
         </button>
@@ -378,17 +446,33 @@ watch(activeView, () => {
         <div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60">
           <div class="flex items-start justify-between gap-2">
             <div class="min-w-0">
-              <p class="truncate text-xs font-bold text-slate-900 dark:text-white">{{ currentUser.fullName }}</p>
-              <p class="truncate text-[10px] text-slate-500 dark:text-slate-400">{{ currentUser.email }}</p>
+              <p
+                class="truncate text-xs font-bold text-slate-900 dark:text-white"
+              >
+                {{ currentUser.fullName }}
+              </p>
+              <p
+                class="truncate text-[10px] text-slate-500 dark:text-slate-400"
+              >
+                {{ currentUser.email }}
+              </p>
             </div>
-            <span class="shrink-0 rounded-md px-1.5 py-0.5 text-[10px] font-bold" :class="roleBadgeClass">
+            <span
+              class="shrink-0 rounded-md px-1.5 py-0.5 text-[10px] font-bold"
+              :class="roleBadgeClass"
+            >
               {{ currentUser.role }}
             </span>
           </div>
-          <p v-if="currentUser.allowedStoreCode" class="mt-1.5 text-[10px] font-semibold text-amber-600 dark:text-amber-400">
+          <p
+            v-if="currentUser.allowedStoreCode"
+            class="mt-1.5 text-[10px] font-semibold text-amber-600 dark:text-amber-400"
+          >
             Şube Kısıtı: {{ currentUser.allowedStoreCode }}
           </p>
-          <div class="mt-2.5 flex items-center gap-1.5 border-t border-slate-200/70 pt-2 dark:border-slate-700">
+          <div
+            class="mt-2.5 flex items-center gap-1.5 border-t border-slate-200/70 pt-2 dark:border-slate-700"
+          >
             <button
               @click="passwordModalOpen = true"
               class="flex flex-1 items-center justify-center gap-1 rounded-lg bg-white px-2 py-1.5 text-[11px] font-semibold text-slate-600 hover:text-indigo-600 dark:bg-slate-900 dark:text-slate-300"
@@ -413,9 +497,15 @@ watch(activeView, () => {
         class="fixed inset-0 z-50 flex bg-slate-950/50 backdrop-blur-[2px] lg:hidden"
         @click.self="mobileMenuOpen = false"
       >
-        <div class="flex h-full w-64 flex-col bg-white p-4 shadow-xl dark:bg-slate-900">
-          <div class="mb-4 flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800">
-            <span class="font-display text-sm font-extrabold text-slate-900 dark:text-white">
+        <div
+          class="flex h-full w-64 flex-col bg-white p-4 shadow-xl dark:bg-slate-900"
+        >
+          <div
+            class="mb-4 flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800"
+          >
+            <span
+              class="font-display text-sm font-extrabold text-slate-900 dark:text-white"
+            >
               Nebim V3 Analytics
             </span>
             <button @click="mobileMenuOpen = false" class="p-1 text-slate-400">
@@ -438,17 +528,22 @@ watch(activeView, () => {
                 <component :is="item.icon" class="h-4 w-4" />
                 {{ item.label }}
               </span>
-              <span v-if="item.badge !== undefined" class="text-[11px] font-bold opacity-80">
+              <span
+                v-if="item.badge !== undefined"
+                class="text-[11px] font-bold opacity-80"
+              >
                 {{ item.badge }}
               </span>
             </button>
           </nav>
-          <div class="space-y-2 border-t border-slate-100 pt-3 dark:border-slate-800">
+          <div
+            class="space-y-2 border-t border-slate-100 pt-3 dark:border-slate-800"
+          >
             <button
               @click="
                 () => {
-                  mobileMenuOpen = false
-                  historyOpen = true
+                  mobileMenuOpen = false;
+                  historyOpen = true;
                 }
               "
               class="flex w-full items-center justify-center gap-2 rounded-xl border border-slate-200 px-3 py-2 text-xs font-bold dark:border-slate-700"
@@ -459,8 +554,8 @@ watch(activeView, () => {
               v-if="canUpload"
               @click="
                 () => {
-                  mobileMenuOpen = false
-                  importOpen = true
+                  mobileMenuOpen = false;
+                  importOpen = true;
                 }
               "
               class="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-3 py-2.5 text-xs font-bold text-white"
@@ -491,7 +586,9 @@ watch(activeView, () => {
             <Menu class="h-5 w-5" />
           </button>
           <div class="min-w-0">
-            <h1 class="truncate font-display text-lg font-extrabold tracking-tight text-slate-900 sm:text-xl dark:text-white">
+            <h1
+              class="truncate font-display text-lg font-extrabold tracking-tight text-slate-900 sm:text-xl dark:text-white"
+            >
               {{ viewTitle.title }}
             </h1>
             <p class="truncate text-xs text-slate-500 dark:text-slate-400">
@@ -536,9 +633,14 @@ watch(activeView, () => {
           {{ dataError }}
         </div>
 
-        <div v-if="dataLoading" class="flex items-center justify-center py-24 text-slate-400">
+        <div
+          v-if="dataLoading"
+          class="flex items-center justify-center py-24 text-slate-400"
+        >
           <Loader2 class="mr-2 h-6 w-6 animate-spin text-indigo-600" />
-          <span class="text-sm font-medium">SQL Server'dan rapor verileri getiriliyor…</span>
+          <span class="text-sm font-medium"
+            >SQL Server'dan rapor verileri getiriliyor…</span
+          >
         </div>
 
         <template v-else>
@@ -586,7 +688,8 @@ watch(activeView, () => {
       <footer
         class="border-t border-slate-200/70 px-6 py-4 text-center text-[11px] text-slate-400 dark:border-slate-800/70"
       >
-        Nebim V3 Analytics · ASP.NET Core 10 MVC + SQL Server · Aktif Rapor: {{ meta.title || meta.fileName }}
+        Nebim V3 Analytics · ASP.NET Core 10 MVC + SQL Server · Aktif Rapor:
+        {{ meta.title || meta.fileName }}
       </footer>
     </div>
 
@@ -628,7 +731,11 @@ watch(activeView, () => {
           @submit.prevent="handleChangePassword"
           class="w-full max-w-sm rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-slate-800 dark:bg-slate-900"
         >
-          <h3 class="font-display text-base font-bold text-slate-900 dark:text-white">Şifre Değiştir</h3>
+          <h3
+            class="font-display text-base font-bold text-slate-900 dark:text-white"
+          >
+            Şifre Değiştir
+          </h3>
           <p class="mt-1 text-xs text-slate-500">{{ currentUser.email }}</p>
           <div class="mt-4 space-y-3">
             <input
@@ -650,7 +757,9 @@ watch(activeView, () => {
           <p
             v-if="cpMsg.text"
             class="mt-3 text-xs font-semibold"
-            :class="cpMsg.type === 'success' ? 'text-emerald-600' : 'text-rose-600'"
+            :class="
+              cpMsg.type === 'success' ? 'text-emerald-600' : 'text-rose-600'
+            "
           >
             {{ cpMsg.text }}
           </p>
