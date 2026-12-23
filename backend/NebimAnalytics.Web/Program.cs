@@ -1,5 +1,6 @@
 using System.Threading.RateLimiting;
 using Microsoft.AspNetCore.Antiforgery;
+using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.Http.Features;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.RateLimiting;
@@ -74,7 +75,13 @@ builder.Services.ConfigureApplicationCookie(options =>
     };
 });
 
-// 4) CSRF / Anti-Forgery koruması (Vue frontend X-CSRF-TOKEN başlığıyla gönderir)
+// 4) DataProtection + CSRF / Anti-Forgery koruması (IIS paylaşımlı hosting için anahtarları yerel klasörde sakla)
+var keysPath = Path.Combine(builder.Environment.ContentRootPath, "App_Data", "DataProtectionKeys");
+Directory.CreateDirectory(keysPath);
+builder.Services.AddDataProtection()
+    .PersistKeysToFileSystem(new DirectoryInfo(keysPath))
+    .SetApplicationName("NebimAnalytics");
+
 builder.Services.AddAntiforgery(options =>
 {
     options.HeaderName = "X-CSRF-TOKEN";
