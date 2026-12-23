@@ -2,10 +2,15 @@
 
 Haftalık Nebim V3 Excel satış ve envanter raporlarını **SQL Server** üzerinde saklayan, rol bazlı yetkilendirme ve güvenlik katmanına sahip tam yığın (full-stack) raporlama paneli.
 
+> 🌐 **Canlı Yayın (Live):** https://ecotest.flyasp.net
+
+---
+
 ## Teknolojiler
 - **Frontend:** Vue 3 (Composition API), Vite, Tailwind CSS v4, Chart.js (`vue-chartjs`), Lucide Icons
 - **Backend:** ASP.NET Core **10.0** MVC, Entity Framework Core **10.0**, ASP.NET Core Identity, ClosedXML
-- **Veritabanı:** Microsoft SQL Server (geliştirmede `(localdb)\MSSQLLocalDB`)
+- **Veritabanı:** Microsoft SQL Server (geliştirmede `(localdb)\MSSQLLocalDB`, canlıda MonsterASP.NET SQL Server)
+- **CI/CD & Hosting:** GitHub Actions + MonsterASP.NET (IIS / FTPS)
 
 ## Özellikler
 - **Genel Bakış:** Satış adedi, tahmini ciro, brüt kâr & marj, envanter, Sell-Through, mağaza karşılaştırması ve etkileşimli grafikler
@@ -18,7 +23,9 @@ Haftalık Nebim V3 Excel satış ve envanter raporlarını **SQL Server** üzeri
   - 5 hatalı denemede 15 dakikalık hesap kilitleme, güçlü parola politikası
   - `.xlsx` magic-byte doğrulama, SHA-256 tekillik kontrolü, formül enjeksiyon koruması ve `AuditLogs` kaydı
 
-## Kurulum & Çalıştırma
+---
+
+## Lokal Kurulum & Çalıştırma
 
 ### 1. Backend (ASP.NET Core MVC)
 ```bash
@@ -33,6 +40,16 @@ npm run dev
 ```
 Frontend `http://localhost:5173` adresinde açılır ve `/api` isteklerini otomatik olarak `http://localhost:5200` backend'ine yönlendirir.
 
+---
+
+## Canlı Ortam & Otomatik Dağıtım (MonsterASP.NET)
+`main` dalına her push yapıldığında [deploy-monsterasp.yml](.github/workflows/deploy-monsterasp.yml) iş akışı otomatik olarak:
+1. Vue 3 arayüzünü derler (`npm ci && npm run build`) ve `backend/NebimAnalytics.Web/wwwroot/` içine kopyalar.
+2. ASP.NET Core 10 uygulamasını publish eder (`dotnet publish -c Release`).
+3. Çıktıyı FTPS üzerinden MonsterASP.NET sunucusuna yükler (`appsettings.Production.json` sunucuda korunur).
+
+---
+
 ## Örnek Geliştirme Hesapları
 | Rol | E-posta | Şifre |
 |---|---|---|
@@ -41,4 +58,3 @@ Frontend `http://localhost:5173` adresinde açılır ve `/api` isteklerini otoma
 | Viewer | `izleyici@nebimpanel.local` | `Viewer123!` |
 
 > **Güvenlik Notu:** Canlı (production) ortama almadan önce `NEBIM_ADMIN_PASSWORD`, `NEBIM_MANAGER_PASSWORD` ve `NEBIM_VIEWER_PASSWORD` ortam değişkenleriyle güçlü şifreler tanımlayın ve `ConnectionStrings:DefaultConnection` değerini tam SQL Server sunucunuza yönlendirin.
-> Gerçek mağaza/maliyet verisi içeriyorsa GitHub deposunu **Private** (özel) olarak oluşturmanız önerilir.
