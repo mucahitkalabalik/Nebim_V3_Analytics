@@ -34,6 +34,12 @@ jobs:
         run: |
           dotnet publish backend/NebimAnalytics.Web/NebimAnalytics.Web.csproj -c Release -o ./publish
 
+      - name: Put site offline (unlock IIS DLLs)
+        run: |
+          echo "<html><body>Güncelleniyor...</body></html>" > app_offline.htm
+          curl -s --ftp-ssl -k --user "${{ secrets.MONSTERASP_FTP_USERNAME }}:${{ secrets.MONSTERASP_FTP_PASSWORD }}" -T app_offline.htm "ftp://${{ secrets.MONSTERASP_FTP_SERVER }}/wwwroot/app_offline.htm" || true
+          sleep 4
+
       - name: Deploy to MonsterASP.NET via FTPS
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -48,3 +54,9 @@ jobs:
             **/.git*
             **/.git*/**
             **/appsettings.Production.json
+            **/app_offline.htm
+
+      - name: Bring site back online
+        if: always()
+        run: |
+          curl -s --ftp-ssl -k --user "${{ secrets.MONSTERASP_FTP_USERNAME }}:${{ secrets.MONSTERASP_FTP_PASSWORD }}" -Q "DELE /wwwroot/app_offline.htm" "ftp://${{ secrets.MONSTERASP_FTP_SERVER }}/" || true
