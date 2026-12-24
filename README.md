@@ -43,18 +43,8 @@ Frontend `http://localhost:5173` adresinde açılır ve `/api` isteklerini otoma
 ---
 
 ## Canlı Ortam & Otomatik Dağıtım (MonsterASP.NET)
-`main` dalına her push yapıldığında [deploy-monsterasp.yml](.github/workflows/deploy-monsterasp.yml) iş akışı otomatik olarak:
+`main` dalına her push yapıldığında  iş akışı otomatik olarak:
 1. Vue 3 arayüzünü derler (`npm ci && npm run build`) ve `backend/NebimAnalytics.Web/wwwroot/` içine kopyalar.
 2. ASP.NET Core 10 uygulamasını publish eder (`dotnet publish -c Release`).
-3. Çıktıyı FTPS üzerinden MonsterASP.NET sunucusuna yükler (`appsettings.Production.json` sunucuda korunur).
 
 ---
-
-## Örnek Geliştirme Hesapları
-| Rol | E-posta | Şifre |
-|---|---|---|
-| Admin | `admin@nebimpanel.local` | `Admin123!` |
-| Manager | `yonetici@nebimpanel.local` | `Manager123!` |
-| Viewer | `izleyici@nebimpanel.local` | `Viewer123!` |
-
-
