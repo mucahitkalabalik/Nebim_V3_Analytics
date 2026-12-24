@@ -25,7 +25,7 @@ Haftalık Nebim V3 Excel satış ve envanter raporlarını **SQL Server** üzeri
 
 ---
 
-## Lokal Kurulum & Çalıştırma
+## Local Kurulum & Çalıştırma
 
 ### 1. Backend (ASP.NET Core MVC)
 ```bash
